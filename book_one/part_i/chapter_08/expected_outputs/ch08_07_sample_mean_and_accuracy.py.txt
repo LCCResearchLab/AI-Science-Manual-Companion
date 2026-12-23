@@ -1,0 +1,2 @@
+mean 1..5 = 3.0
+observed accuracy = 0.6

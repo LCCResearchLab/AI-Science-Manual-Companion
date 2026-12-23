@@ -1,0 +1,7 @@
+after training: w = [-0.2  0.8]  b = -0.5
+training data unchanged by training? True
+before inference: w = [-0.2  0.8]  b = -0.5
+inference unseen A [0.55 0.85]: z = +0.07 -> prediction 1
+inference unseen B [0.45 0.05]: z = -0.55 -> prediction 0
+after inference:  w = [-0.2  0.8]  b = -0.5
+parameters unchanged by inference? True

@@ -1,0 +1,54 @@
+PROVISIONAL EDUCATIONAL DEMONSTRATION — Chapter Four WD V11 (not a sealed Track-A experiment)
+objective L = (sigmoid(w1*0.6 + w2*0.8 + b) - 1)^2 ; same objective, same stopping rule for A and B
+
+EXPERIMENT 1 — primary comparison
+eta=1.0  stop when L <= 0.01  or after 1000 rounds
+start       algorithm     rounds  final_L      final_a   updates  forward  partials  full_grads
+continuity  A coordinate      17  9.915070e-03  0.900426       51       52        51           0
+continuity  B gradient        17  9.397634e-03  0.903059       51       18        51          17
+zero        A coordinate      18  9.593306e-03  0.902055       54       55        54           0
+zero        B gradient        17  9.668763e-03  0.901670       51       18        51          17
+moderate    A coordinate      21  9.934461e-03  0.900328       63       64        63           0
+moderate    B gradient        21  9.452128e-03  0.902778       63       22        63          21
+saturated   A coordinate     111  9.854556e-03  0.900730      333      334       333           0
+saturated   B gradient       112  9.415088e-03  0.902969      336      113       336         112
+median wall-clock time per complete run, microseconds (200 repeats; machine-dependent)
+continuity   A coordinate=    20.7  B gradient=    11.3
+zero         A coordinate=    21.8  B gradient=    11.4
+moderate     A coordinate=    25.5  B gradient=    14.0
+saturated    A coordinate=   133.4  B gradient=    71.8
+
+EXPERIMENT 2 — reach the inverse-problem target a >= 0.995 (L <= 2.5e-5)
+eta=1.0  stop when L <= 2.5e-05  or after 20000 rounds
+start       algorithm     rounds  final_L      final_a   updates  forward  partials  full_grads
+continuity  A coordinate    5101  2.499794e-05  0.995000    15303    15304     15303           0
+continuity  B gradient      5098  2.499969e-05  0.995000    15294     5099     15294        5098
+zero        A coordinate    5102  2.499539e-05  0.995000    15306    15307     15306           0
+zero        B gradient      5099  2.499694e-05  0.995000    15297     5100     15297        5099
+moderate    A coordinate    5105  2.499809e-05  0.995000    15315    15316     15315           0
+moderate    B gradient      5103  2.499519e-05  0.995000    15309     5104     15309        5103
+saturated   A coordinate    5195  2.499747e-05  0.995000    15585    15586     15585           0
+saturated   B gradient      5193  2.499983e-05  0.995000    15579     5194     15579        5193
+median wall-clock time per complete run, microseconds (200 repeats; machine-dependent)
+continuity   A coordinate=  6536.2  B gradient=  3551.0
+zero         A coordinate=  6525.9  B gradient=  3533.5
+moderate     A coordinate=  6566.7  B gradient=  3546.8
+saturated    A coordinate=  6672.4  B gradient=  3621.4
+
+EXPERIMENT 3 — learning-rate sensitivity (rounds to L <= 0.01; max 1000)
+eta               continuity                   zero               moderate              saturated
+0.25         A=  69 / B=  69        A=  71 / B=  71        A=  86 / B=  85        A= 443 / B= 443
+1.0          A=  17 / B=  17        A=  18 / B=  17        A=  21 / B=  21        A= 111 / B= 112
+4.0          A=   4 / B=   3        A=   4 / B=   2        A=   5 / B=   4        A=  28 / B=  28
+
+FINAL PARAMETERS, continuity start, Experiment 1 (different points, similar loss)
+A coordinate w1=1.128188 w2=0.605729 b=1.040466 z=2.201962
+B gradient   w1=1.097504 w2=0.596672 b=1.095840 z=2.231681
+
+FINAL PARAMETERS, continuity start, Experiment 2, versus the exact solution nearest the start
+nearest exact w1=2.015991 w2=1.821322 b=2.626652 z=5.293305
+A coordinate w1=2.058939 w2=1.844109 b=2.582695 z=5.293346  (theta - start)_j / x_j = 2.598232  2.555137  2.482695
+B gradient   w1=2.015993 w2=1.821324 b=2.626656 z=5.293311  (theta - start)_j / x_j = 2.526656  2.526656  2.526656
+
+SELF-CHECK (counting identities, monotone loss, L0 and Section 11 five-update losses): OK
+STATUS: provisional educational demonstration pending Author experimental GO — not counted as sealed PASS

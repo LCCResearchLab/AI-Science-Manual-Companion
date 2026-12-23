@@ -1,0 +1,6 @@
+object           label  redness-only  redness+sweetness
+red apple            1             1                  1
+tomato               0             1                  0
+sweeter tomato       0             1                  1
+greener apple        1             0                  0
+correct answers: redness-only 1 of 4, redness+sweetness 2 of 4

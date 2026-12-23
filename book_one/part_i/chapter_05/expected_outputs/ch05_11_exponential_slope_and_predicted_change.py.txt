@@ -1,0 +1,5 @@
+Function value:   0.786627861
+Analytical slope: -0.786627861
+Numerical slope:  -0.786627861
+Predicted change: -0.000786628
+Actual change:    -0.000786235

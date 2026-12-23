@@ -1,0 +1,6 @@
+first two features equal (red apple vs tomato)? True
+object         label  two-feature  three-feature
+red apple          1            1              1
+tomato             0            1              0
+greener apple      1            0              0
+same input twice gives same output? True

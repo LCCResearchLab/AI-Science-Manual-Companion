@@ -1,0 +1,4 @@
+0 red pixels out of 100 -> redness = 0.00
+30 red pixels out of 100 -> redness = 0.30
+70 red pixels out of 100 -> redness = 0.70
+100 red pixels out of 100 -> redness = 1.00

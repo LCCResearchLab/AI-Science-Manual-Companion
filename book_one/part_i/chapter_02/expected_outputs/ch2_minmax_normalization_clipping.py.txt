@@ -1,0 +1,6 @@
+mass 0.05 kg -> raw -0.10 -> clipped 0.00
+mass 0.08 kg -> raw -0.04 -> clipped 0.00
+mass 0.24 kg -> raw +0.28 -> clipped 0.28
+mass 0.40 kg -> raw +0.60 -> clipped 0.60
+mass 0.65 kg -> raw +1.10 -> clipped 1.00
+mass 0.75 kg -> raw +1.30 -> clipped 1.00

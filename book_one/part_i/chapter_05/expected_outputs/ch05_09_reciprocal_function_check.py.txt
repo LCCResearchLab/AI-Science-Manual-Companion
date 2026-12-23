@@ -1,0 +1,2 @@
+Analytical: -0.16000000
+Numerical:  -0.16000000

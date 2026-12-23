@@ -1,0 +1,6 @@
+  0 degrees = 0.0000 radians, cos = +1.0000
+ 45 degrees = 0.7854 radians, cos = +0.7071
+ 90 degrees = 1.5708 radians, cos = +0.0000
+180 degrees = 3.1416 radians, cos = -1.0000
+360 degrees = 6.2832 radians, cos = +1.0000
+raw cos(90 degrees) = 6.123233995736766e-17

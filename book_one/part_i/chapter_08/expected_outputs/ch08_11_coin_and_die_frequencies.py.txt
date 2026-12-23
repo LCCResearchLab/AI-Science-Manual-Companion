@@ -1,0 +1,3 @@
+coin 100 flips: heads=54  experimental P(H)=0.54  theoretical=0.50
+die 600 rolls: sixes=113  experimental P(6)=0.188  theoretical=0.167
+STATUS: educational demonstration — Chapter Eight

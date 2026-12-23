@@ -1,0 +1,29 @@
+PROVISIONAL EDUCATIONAL DEMONSTRATION — Chapter Four WD V11 (not a sealed Track-A experiment)
+a*=0.995  z*=ln(a*/(1-a*))=5.293304824724491  check sigmoid(z*)=0.995000000000
+
+ONE LABELED EXAMPLE (apple x=(0.6,0.8), a*=0.995): many exact solutions
+candidate             w1          w2          b           z_apple     a_apple   a_on_x_B
+C1 adjust b only     +0.500000  -0.200000  +5.153305  5.293305  0.995000  0.996254
+C2 adjust w1 only    +8.922175  -0.200000  +0.100000  5.293305  0.995000  0.999700
+C3 adjust w2 only    +0.500000  +6.116631  +0.100000  5.293305  0.995000  0.761635
+C4 minimum norm      +1.587991  +2.117322  +2.646652  5.293305  0.995000  0.986448
+C5 nearest to start  +2.015991  +1.821322  +2.626652  5.293305  0.995000  0.990274
+
+TWO LABELED EXAMPLES (apple + x_B, a*_B=0.005): none of C1-C5 fits x_B; a line of solutions remains
+free b      w1          w2          a_apple   a_B       a_on_x_C
+-3.0  -4.036325  +13.393875  0.995000  0.005000  0.552530
++0.0  -7.218143  +12.030238  0.995000  0.005000  0.897103
++3.0  -10.399961  +10.666602  0.995000  0.005000  0.984015
+
+THREE LABELED EXAMPLES (apple, x_B, x_C): unique exact solution
+w1=-3.693003  w2=+13.541012  b=-3.323703
+  x=(0.6, 0.8)  desired=0.995  output=0.995000
+  x=(0.9, 0.1)  desired=0.005  output=0.005000
+  x=(0.2, 0.3)  desired=0.5  output=0.500000
+
+FOUR LABELED EXAMPLES (add x_D): overdetermined
+  x_D=(0.5, 0.5)  desired=0.9  output of 3-example solution=0.832061
+  No exact solution satisfies all four labels; a loss must be minimised instead.
+
+SELF-CHECK (z* anchor, five distinct exact solutions, unique 3-example solve, inconsistent 4th): OK
+STATUS: provisional educational demonstration pending Author experimental GO — not counted as sealed PASS

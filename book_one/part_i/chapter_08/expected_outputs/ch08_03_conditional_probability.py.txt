@@ -1,0 +1,2 @@
+possible after 'even' = [2, 4, 6]
+P(six | even) = 0.3333333333333333

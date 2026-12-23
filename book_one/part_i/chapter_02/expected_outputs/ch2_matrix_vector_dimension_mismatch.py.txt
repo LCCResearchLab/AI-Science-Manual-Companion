@@ -1,0 +1,3 @@
+W shape: (2, 2)  bad shape: (3,)
+error type: ValueError
+corrected W @ x = [0.14 0.3 ]

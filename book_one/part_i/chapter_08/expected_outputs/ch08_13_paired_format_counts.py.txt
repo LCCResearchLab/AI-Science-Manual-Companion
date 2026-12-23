@@ -1,0 +1,8 @@
+Mosaic: A+/B+=43  A+/B-=17  A-/B+=19  A-/B-=21
+Discordant: A-only-correct=17  B-only-correct=19
+Delta-hat(B-A)=+0.0200
+Wald 95% CI for paired difference=[-0.0975, 0.1375]  includes_zero=True
+Continuity-corrected McNemar chi2=0.027778  two-sided p≈0.8676
+Conclusion: the experiment did not establish a statistically significant format difference.
+This does not prove the two formats are equivalent.
+STATUS: educational demonstration — Chapter Eight

@@ -1,0 +1,29 @@
+z | sigmoid(z) | slope sigmoid'(z) | central difference
+-6 | 0.002473 | 0.002467 | 0.002467
+-3 | 0.047426 | 0.045177 | 0.045177
+0 | 0.500000 | 0.250000 | 0.250000
+0.24 | 0.559714 | 0.246434 | 0.246434
+1 | 0.731059 | 0.196612 | 0.196612
+3 | 0.952574 | 0.045177 | 0.045177
+4 | 0.982014 | 0.017663 | 0.017663
+6 | 0.997527 | 0.002467 | 0.002467
+7 | 0.999089 | 0.000910 | 0.000910
+largest |hand - numeric| = 9.5e-12
+
+Chapter Three equal +1 steps, explained by slopes
+interval | output change (Ch3) | slope at start | slope at end
+0 -> 1 | 0.231059 | 0.250000 | 0.196612
+3 -> 4 | 0.029440 | 0.045177 | 0.017663
+6 -> 7 | 0.001562 | 0.002467 | 0.000910
+
+Ratio of slopes: centre versus saturated
+  sigmoid'(0) / sigmoid'(6) = 101.4
+
+Effect on learning a weight: da/dw1 = sigmoid'(z) * x1 with x1 = 0.6
+  z = 0.24: da/dw1 = 0.147861
+  z = 6: da/dw1 = 0.001480
+
+Other activations at z = 0.24 and z = 6
+  z = 0.24: tanh' = 1 - tanh^2 = 0.944542; ReLU' = 1
+  z = 6: tanh' = 1 - tanh^2 = 0.000025; ReLU' = 1
+CHECK: slope peaks at 0.25 and collapses in the flat region -> PASS

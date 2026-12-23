@@ -1,0 +1,10 @@
+fixed-model evaluation on the four training rows:
+  Apple         z = +0.02  prediction = 1  label = 1
+  Banana        z = -0.60  prediction = 0  label = 0
+  Orange        z = -0.50  prediction = 0  label = 0
+  Another apple z = +0.14  prediction = 1  label = 1
+training rows correct: 4 of 4
+inference on unseen illustrative inputs (no labels exist for them):
+  x = [0.55 0.85]  z = +0.07  prediction = 1
+  x = [0.45 0.05]  z = -0.55  prediction = 0
+parameters unchanged by evaluation and inference? True

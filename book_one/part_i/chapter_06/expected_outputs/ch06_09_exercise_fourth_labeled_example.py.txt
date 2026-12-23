@@ -1,0 +1,5 @@
+w1=6.227417  w2=12.454835  b=-8.407014
+  apple          output=0.995000
+  banana         output=0.005000
+  another apple  output=0.995000
+  orange         output=0.009280

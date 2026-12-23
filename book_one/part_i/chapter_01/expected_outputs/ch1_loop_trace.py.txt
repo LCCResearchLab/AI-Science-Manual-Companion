@@ -1,0 +1,5 @@
+start total = 0.0
+iteration 1: r = 0.6, 0.0 + 0.6 = 0.6
+iteration 2: r = 0.8, 0.6 + 0.8 = 1.4
+iteration 3: r = 0.7, 1.4 + 0.7 = 2.0999999999999996
+final total = 2.0999999999999996

@@ -1,0 +1,22 @@
+ 1 Apple         z = +0.000  y_hat = 0  y* = 1  e =  1
+     update -> w = [0.3 0.4], b = 0.5
+ 2 Banana        z = +0.650  y_hat = 1  y* = 0  e = -1
+     update -> w = [0.05 0.4 ], b = 0.0
+ 3 Orange        z = +0.060  y_hat = 1  y* = 0  e = -1
+     update -> w = [-0.15  0.35], b = -0.5
+ 4 Another apple z = -0.245  y_hat = 0  y* = 1  e =  1
+     update -> w = [0.05 0.8 ], b = 0.0
+epoch 1: mistakes = 4, w = [0.05 0.8 ], b = 0.0
+ 5 Apple         z = +0.670  y_hat = 1  y* = 1  e =  0
+ 6 Banana        z = +0.025  y_hat = 1  y* = 0  e = -1
+     update -> w = [-0.2  0.8], b = -0.5
+ 7 Orange        z = -0.500  y_hat = 0  y* = 0  e =  0
+ 8 Another apple z = +0.140  y_hat = 1  y* = 1  e =  0
+epoch 2: mistakes = 1, w = [-0.2  0.8], b = -0.5
+ 9 Apple         z = +0.020  y_hat = 1  y* = 1  e =  0
+10 Banana        z = -0.600  y_hat = 0  y* = 0  e =  0
+11 Orange        z = -0.500  y_hat = 0  y* = 0  e =  0
+12 Another apple z = +0.140  y_hat = 1  y* = 1  e =  0
+epoch 3: mistakes = 0, w = [-0.2  0.8], b = -0.5
+total sample presentations = 12
+total parameter updates    = 5

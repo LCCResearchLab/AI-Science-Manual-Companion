@@ -1,0 +1,68 @@
+PROVISIONAL EDUCATIONAL DEMONSTRATION — Chapter Four WD V12 Section 14 (not a sealed Track-A experiment)
+
+PART 1  gradient with respect to the input (continuity neuron, apple)
+  dL/dz = -0.217003
+  dL/dx1 = dL/dz * w1 = -0.217003 * +0.5 = -0.108502   (finite difference -0.108502)
+  dL/dx2 = dL/dz * w2 = -0.217003 * -0.2 = +0.043401   (finite difference +0.043401)
+
+PART 2  a 2 -> 3 -> 1 network on the continuity apple (illustrative weights)
+  forward
+    hidden 1: z = +0.240000   h = sigmoid(z) = 0.559714
+    hidden 2: z = +0.190000   h = sigmoid(z) = 0.547358
+    hidden 3: z = +0.150000   h = sigmoid(z) = 0.537430
+    output:   z = +0.385600   y_hat = 0.595223   label 1   L = 0.163844
+  backward
+    dL/dy_hat = -0.809554    dL/dz_out = -0.195048
+    output weights dL/dv = -0.109171  -0.106761  -0.104825   dL/db2 = -0.195048
+    sent back to hidden dL/dh = -0.117029  +0.078019  -0.097524
+    hidden dL/dz_h = -0.028840  +0.019330  -0.024244
+    hidden 1 dL/dW1 row = (-0.017304, -0.023072)   dL/db1 = -0.028840
+    hidden 2 dL/dW1 row = (+0.011598, +0.015464)   dL/db1 = +0.019330
+    hidden 3 dL/dW1 row = (-0.014547, -0.019395)   dL/db1 = -0.024244
+  merge at the inputs (each input feeds three hidden neurons; backward contributions ADD)
+    dL/dx1 = (-0.014420) + (-0.005799) + (-0.004849) = -0.025068
+    dL/dx2 = (+0.005768) + (+0.007732) + (-0.002424) = +0.011075
+  max |backward - finite difference| over 13 parameters + 2 inputs = 5.1e-11
+
+PART 3  activation functions and their derivatives
+  z        sigmoid   sigmoid'   tanh       tanh'      ReLU      ReLU'
+  -5.86    0.002843  0.002835   -0.999984  0.000033   0.0000    0
+  -1.00    0.268941  0.196612   -0.761594  0.419974   0.0000    0
+  +0.00    0.500000  0.250000   +0.000000  1.000000   0.0000    0
+  +0.24    0.559714  0.246434   +0.235496  0.944542   0.2400    1
+  +1.00    0.731059  0.196612   +0.761594  0.419974   1.0000    1
+  +5.86    0.997157  0.002835   +0.999984  0.000033   5.8600    1
+  maxima of the slope: sigmoid 0.25 at z=0; tanh 1 at z=0; ReLU 1 for every z>0 (0 for z<0)
+
+PART 4  multi-example training (continuity neuron, eta = 1.0)
+  start:            apple a = 0.559714 (label 1)   banana a = 0.586618 (label 0)   combined loss = 0.268986
+  first-step gradients (w1, w2, b):
+    apple  -0.130202  -0.173603  -0.217003
+    banana +0.142253  +0.000000  +0.284506
+    mean   +0.006026  -0.086801  +0.033752
+  apple only        5 steps: w=(+0.875760, +0.301013) b=+0.726267   apple a = 0.816458   banana a = 0.762085   combined loss = 0.307231
+  apple only      100 steps: w=(+1.400552, +1.000736) b=+1.600920   apple a = 0.962379   banana a = 0.908976   combined loss = 0.413826
+  apple + banana    5 steps: w=(+0.464197, +0.216447) b=-0.075717   apple a = 0.592898   banana a = 0.539016   combined loss = 0.228135
+  apple + banana  100 steps: w=(+0.180729, +3.855965) b=-1.552533   apple a = 0.837627   banana a = 0.188136   combined loss = 0.030880
+
+PART 5  three outputs: z = W x + b with the Chapter Two three-row layer, one-hot apple label (1, 0, 0)
+  apple   z = +0.240000  a = 0.559714  target 1  dL/dz = -0.217003  dL/dW row = (-0.130202, -0.173603)
+  banana  z = +0.190000  a = 0.547358  target 0  dL/dz = +0.271224  dL/dW row = (+0.162734, +0.216979)
+  orange  z = +0.150000  a = 0.537430  target 0  dL/dz = +0.267209  dL/dW row = (+0.160325, +0.213767)
+  loss = sum of three squared gaps = 0.782283
+  dL/dW is the outer product (dL/dz) x^T: shape 3 x 2, the same shape as W
+  dL/dx = W^T (dL/dz) = (-0.136427, +0.178611)
+  after one update (eta = 1): a = 0.662400  0.412789  0.405062   loss = 0.448444
+
+PART 6  vanishing gradient: product of n local slopes
+  n    0.25^n (sigmoid best case)   sigmoid chain   tanh chain    ReLU chain (active)
+  1    2.500000e-01                 2.464343e-01    9.445418e-01  1.000000e+00
+  2    6.250000e-02                 5.702459e-02    8.940367e-01  1.000000e+00
+  3    1.562500e-02                 1.290487e-02    8.478860e-01  1.000000e+00
+  5    9.765625e-04                 6.528881e-04    7.666868e-01  1.000000e+00
+  10   9.536743e-07                 3.740607e-07    6.119322e-01  1.000000e+00
+  20   9.094947e-13                 1.227600e-13    4.231154e-01  1.000000e+00
+  chains: n one-input neurons, weight 1, bias 0, input 0.24
+
+SELF-CHECK (dL/dx vs finite difference, 2-3-1 backward vs finite difference, Section 11 anchor, banana separation, Chapter Two scores, vanishing product): OK
+STATUS: provisional educational demonstration pending Author experimental GO — not counted as sealed PASS

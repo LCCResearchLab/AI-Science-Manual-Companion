@@ -1,0 +1,4 @@
+cos(u, v)  = 0.7071
+cos(u, 3v) = 0.7071
+cos(u, -v) = -0.7071
+cos(u, 0v) = None

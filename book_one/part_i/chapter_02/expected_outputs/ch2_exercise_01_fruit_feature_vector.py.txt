@@ -1,0 +1,2 @@
+feature vector x_display = [0.24 0.7 ]
+shape = (2,)

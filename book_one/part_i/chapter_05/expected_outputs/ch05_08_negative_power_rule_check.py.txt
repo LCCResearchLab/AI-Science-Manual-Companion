@@ -1,0 +1,3 @@
+n=3, x=2.0
+Analytical: -0.18750000
+Numerical:  -0.18750000

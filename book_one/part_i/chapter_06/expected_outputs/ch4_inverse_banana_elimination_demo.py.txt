@@ -1,0 +1,33 @@
+PROVISIONAL EDUCATIONAL DEMONSTRATION — Chapter Four WD V12 Section 7.6 (not a sealed Track-A experiment)
+z* = ln(0.995/0.005) = ln 199 = 5.293304824724491   sigmoid(z*) = 0.995000
+
+ONE LABELED EXAMPLE (apple): many exact solutions
+candidate             w1          w2          b           a_apple   a_banana
+C1 change b only     +0.500000  -0.200000  +5.153305  0.995000  0.995518
+C2 change w1 only    +8.922175  -0.200000  +0.100000  0.995000  0.989657
+C3 change w2 only    +0.500000  +6.116631  +0.100000  0.995000  0.586618
+C4 minimum norm      +1.587991  +2.117322  +2.646652  0.995000  0.968951
+C5 nearest to start  +2.015991  +1.821322  +2.626652  0.995000  0.974285
+
+TWO LABELED EXAMPLES (apple 0.995, banana 0.005): a line of solutions remains
+free b      w1           w2           a_apple   a_banana  a_orange
+-3.0   -4.586610  +13.806588  0.995000  0.005000  0.030650
++0.0   -10.586610  +14.556588  0.995000  0.005000  0.058470
++3.0   -16.586610  +15.306588  0.995000  0.005000  0.108710
+
+THREE LABELED EXAMPLES (apple, banana, orange) by hand elimination
+  E2 - E3: 0.1 w1 - 0.1 w2 = 0           -> w2 = w1
+  E1 - E2: 0.1 w1 + 0.8 w2 = 2 z* = 10.586610 -> 0.9 w1 = 10.586610
+  w1 = w2 = 11.762900   b = -z* - 0.5 w1 = -11.174755
+  x=(0.6, 0.8)  desired=0.995  output=0.995000
+  x=(0.5, 0.0)  desired=0.005  output=0.005000
+  x=(0.4, 0.1)  desired=0.005  output=0.005000
+
+FOURTH LABELED EXAMPLE (Chapter Two 'another apple' (0.4, 0.9), desired 0.995)
+  three-example solution gives z = 4.117015, output = 0.983968 (not 0.995): no exact four-example solution
+
+ADVANCED CROSS-CHECK (Cramer's rule)
+  determinant = -0.090000   solution = (+11.762900, +11.762900, -11.174755)   max |elimination - Cramer| = 3.6e-15
+
+SELF-CHECK (z* anchor, five exact apple solutions, two-example line, unique elimination solve, inconsistent 4th, Cramer agreement): OK
+STATUS: provisional educational demonstration pending Author experimental GO — not counted as sealed PASS

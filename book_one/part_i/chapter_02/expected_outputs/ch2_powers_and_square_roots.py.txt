@@ -1,0 +1,6 @@
+0.5476
+0.74
+9 9
+3.0
+plain sum of +3 and -3 = 0
+sum of squares = 18

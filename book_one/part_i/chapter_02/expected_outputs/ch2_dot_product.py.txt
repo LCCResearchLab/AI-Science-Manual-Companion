@@ -1,0 +1,2 @@
+weighted_sum = 0.14
+z = weighted_sum + bias = 0.24

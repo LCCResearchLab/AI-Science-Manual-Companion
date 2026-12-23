@@ -1,0 +1,27 @@
+Analytical vs finite difference (h = 1e-05, tolerance 1e-08)
+function | x | hand | forward | central | |central - hand|
+x^2 | 3 | 6.0000000000 | 6.0000100000 | 6.0000000000 | 3.93e-11
+x^3 | 2 | 12.0000000000 | 12.0000600003 | 12.0000000002 | 2.12e-10
+3x^2 + 2x + 1 | 1 | 8.0000000000 | 8.0000300001 | 8.0000000000 | 8.00e-12
+e^x | 0 | 1.0000000000 | 1.0000050000 | 1.0000000000 | 1.21e-11
+e^x | 0.24 | 1.2712491503 | 1.2712555066 | 1.2712491503 | 1.50e-11
+ln x | 2 | 0.5000000000 | 0.4999987500 | 0.5000000000 | 8.83e-12
+largest central-difference error = 2.12e-10
+
+Step-size experiment: derivative of e^x at x = 1 (true value e)
+h | forward error | central error
+1e-01 | 1.41e-01 | 4.53e-03
+1e-02 | 1.36e-02 | 4.53e-05
+1e-03 | 1.36e-03 | 4.53e-07
+1e-04 | 1.36e-04 | 4.53e-09
+1e-05 | 1.36e-05 | 5.86e-11
+1e-06 | 1.36e-06 | 1.63e-10
+1e-07 | 1.40e-07 | 5.86e-11
+1e-08 | 6.60e-09 | 6.60e-09
+1e-09 | 2.15e-07 | 6.60e-09
+1e-10 | 1.55e-06 | 6.73e-07
+1e-11 | 3.26e-05 | 1.04e-05
+1e-12 | 4.32e-04 | 2.10e-04
+best forward step ~ 1e-08; best central step ~ 1e-05
+CHECK: hand derivatives match central differences within 1e-8 -> PASS
+CHECK: too-small steps lose accuracy to rounding -> PASS

@@ -1,0 +1,12 @@
+z* = 5.293304824724491   sigmoid(z*) = 0.995000
+candidate           w1         w2         b          a_apple   a_banana
+C1 change b only    +0.50000  -0.20000  +5.15330  0.995000  0.995518
+C2 change w1 only   +8.92217  -0.20000  +0.10000  0.995000  0.989657
+C3 change w2 only   +0.50000  +6.11663  +0.10000  0.995000  0.586618
+C4 minimum norm     +1.58799  +2.11732  +2.64665  0.995000  0.968951
+C5 nearest to start +2.01599  +1.82132  +2.62665  0.995000  0.974285
+three examples: w1=+11.762900 w2=+11.762900 b=-11.174755
+  apple   x=(0.6, 0.8) desired=0.995 output=0.995000
+  banana  x=(0.5, 0.0) desired=0.005 output=0.005000
+  orange  x=(0.4, 0.1) desired=0.005 output=0.005000
+another apple x=(0.4, 0.9) desired=0.995 output=0.983968

@@ -1,0 +1,16 @@
+#!/usr/bin/env python3
+"""Chapter Three — function experiment: f(x)=2x+1 at x=0.24."""
+
+def f(x: float) -> float:
+    """Affine teaching example used throughout Section 1."""
+    return 2.0 * x + 1.0
+
+x = 0.24
+y = f(x)
+print("Input x =", x)
+print("Function: 2x + 1")
+print("Output f(x) =", y)
+print("Hand check: 2*0.24 + 1 =", 2 * 0.24 + 1)
+
+if __name__ == "__main__":
+    assert abs(y - 1.48) < 1e-12

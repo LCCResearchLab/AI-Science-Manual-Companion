@@ -1,0 +1,2 @@
+composition hand=5.9200000000 numeric=5.9200000000
+neuron hand=0.1478605681 numeric=0.1478605681

@@ -1,0 +1,7 @@
+[0.24 0.7 ]
+(2,)
+first component (mass in kg) = 0.24
+second component (redness) = 0.7
+embedding-sized placeholder shape = (768,)
+number of components = 768
+smallest and largest entry = 0.0 0.0

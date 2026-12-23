@@ -1,0 +1,11 @@
+Apple loss-gradient check (analytical vs central difference)
+z=0.2400 a=0.559714 L=0.193852 dL/dz=-0.217003
+h=1e-05  tolerance=1e-08
+
+param       analytical       numerical        |diff|     ok?
+w1       -0.1302019799   -0.1302019799      1.07e-12      OK
+w2       -0.1736026398   -0.1736026398      2.35e-12      OK
+b        -0.2170032998   -0.2170032998      3.31e-12      OK
+
+Note: this verifies loss derivatives ∂L/∂θ, not activation derivatives ∂a/∂θ.
+CHECK: OK (educational demonstration — not sealed)

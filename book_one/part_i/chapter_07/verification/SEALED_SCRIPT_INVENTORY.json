@@ -1,0 +1,36 @@
+{
+  "chapter": "seven",
+  "class": "historical_sealed_track_a_mirrors",
+  "expected_count": 13,
+  "scripts": [
+    "ch4_apple_neuron_loss.py",
+    "ch4_apple_other_fruits_verification.py",
+    "ch4_apple_vs_other_fruits.py",
+    "ch4_autograd_match.py",
+    "ch4_chain_rule_numeric.py",
+    "ch4_computational_graph_manual.py",
+    "ch4_finite_difference_check.py",
+    "ch4_neuron_learning_preview.py",
+    "ch4_neuron_partials.py",
+    "ch4_sigmoid_slope.py",
+    "ch4_speed_secant_tangent.py",
+    "ch4_tiny_gradient.py",
+    "ch4_tiny_loss_steps.py"
+  ],
+  "canonical_locations": {
+    "ch4_speed_secant_tangent.py": "book_one/part_i/chapter_04/python/ch4_speed_secant_tangent.py",
+    "ch4_finite_difference_check.py": "book_one/part_i/chapter_04/python/ch4_finite_difference_check.py",
+    "ch4_neuron_partials.py": "book_one/part_i/chapter_04/python/ch4_neuron_partials.py",
+    "ch4_apple_neuron_loss.py": "book_one/part_i/chapter_05/python/ch4_apple_neuron_loss.py",
+    "ch4_chain_rule_numeric.py": "book_one/part_i/chapter_05/python/ch4_chain_rule_numeric.py",
+    "ch4_tiny_loss_steps.py": "book_one/part_i/chapter_05/python/ch4_tiny_loss_steps.py",
+    "ch4_tiny_gradient.py": "book_one/part_i/chapter_06/python/ch4_tiny_gradient.py",
+    "ch4_apple_other_fruits_verification.py": "book_one/part_i/chapter_07/python/ch4_apple_other_fruits_verification.py",
+    "ch4_apple_vs_other_fruits.py": "book_one/part_i/chapter_07/python/ch4_apple_vs_other_fruits.py",
+    "ch4_autograd_match.py": "book_one/part_i/chapter_07/python/ch4_autograd_match.py",
+    "ch4_computational_graph_manual.py": "book_one/part_i/chapter_07/python/ch4_computational_graph_manual.py",
+    "ch4_neuron_learning_preview.py": "book_one/part_i/chapter_07/python/ch4_neuron_learning_preview.py",
+    "ch4_sigmoid_slope.py": "book_one/part_i/chapter_07/python/ch4_sigmoid_slope.py"
+  },
+  "pass_marker": "final stdout line ends with '-> PASS'"
+}

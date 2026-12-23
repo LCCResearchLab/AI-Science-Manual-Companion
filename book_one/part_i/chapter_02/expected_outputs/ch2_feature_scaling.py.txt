@@ -1,0 +1,2 @@
+distance_raw_units = 0.2282542442102666
+distance_weight_in_grams = 110.00018181803156

@@ -1,0 +1,3 @@
+M shape (2, 3)  v shape (3,)
+M @ v = [2. 1.]
+M @ M is undefined: inner sizes 3 and 2 differ

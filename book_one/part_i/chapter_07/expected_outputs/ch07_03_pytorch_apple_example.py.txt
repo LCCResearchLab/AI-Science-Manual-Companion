@@ -1,0 +1,5 @@
+z=0.240000
+a=0.559714
+loss=0.193852
+w.grad = tensor([-0.1302, -0.1736], dtype=torch.float64)
+b.grad = tensor(-0.2170, dtype=torch.float64)

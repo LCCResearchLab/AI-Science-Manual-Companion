@@ -1,0 +1,19 @@
+ONE-APPLE UPDATE SERIES
+training input x=(0.6,0.8), desired output y*=1.0
+start: z=0.240000, a=0.559714, L=0.193852
+after 5 steps: a=0.816458, L=0.033688
+learned parameters: w1=0.875760, w2=0.301013, b=0.726267
+
+CHAPTER TWO REPRESENTATION PROBES (existing values, no labels supplied)
+apple display vector: x=(0.24, 0.7), model output=0.758991
+same display with redness changed: x=(0.24, 0.2), model output=0.730400
+No correctness or accuracy can be computed without compatible labels and evaluation conditions.
+
+CHAPTER THREE LABELED XOR BASKETS (independent hand-designed verifier)
+(sweet,red)=(0, 0) -> prediction=0, label=0
+(sweet,red)=(0, 1) -> prediction=1, label=1
+(sweet,red)=(1, 0) -> prediction=1, label=1
+(sweet,red)=(1, 1) -> prediction=0, label=0
+hand-designed XOR verifier: 4/4 correct
+This verifier uses different feature meanings and hand-designed weights; it does not validate the one-apple learner.
+CHECK: apple loss falls, but independent evidence is still required -> PASS

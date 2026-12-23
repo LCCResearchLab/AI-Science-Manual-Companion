@@ -1,0 +1,8 @@
+element-wise A * B =
+ [[0. 2.]
+ [3. 0.]]
+matrix product A @ B =
+ [[2. 1.]
+ [4. 3.]]
+element_wise a * s = [0.72 0.7 ]
+matrix_product W @ x = [0.14 0.3 ]

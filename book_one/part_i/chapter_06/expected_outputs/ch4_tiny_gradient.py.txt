@@ -1,0 +1,20 @@
+start (w1, w2) = (1.0, 1.0), L = 8.0000
+
+Explicit nudges of size 0.001, one parameter at a time
+  nudge w1: L(1.001, 1) = 7.996001, rate = -3.9990
+  nudge w2: L(1, 1.001) = 8.004001, rate = 4.0010
+
+hand gradient    = (-4.0000, 4.0000)
+central gradient = (-4.0000000000, 4.0000000000)
+gradient length  = sqrt(4^2 + 4^2) = 5.6569
+downhill direction (negative gradient) = (4.0000, -4.0000)
+
+Gradient descent on two weights, eta = 0.1
+step | w1 | w2 | L | dL/dw1 | dL/dw2
+0 | 1.0000 | 1.0000 | 8.0000 | -4.0000 | +4.0000
+1 | 1.4000 | 0.6000 | 5.1200 | -3.2000 | +3.2000
+2 | 1.7200 | 0.2800 | 3.2768 | -2.5600 | +2.5600
+3 | 1.9760 | 0.0240 | 2.0972 | -2.0480 | +2.0480
+4 | 2.1808 | -0.1808 | 1.3422 | -1.6384 | +1.6384
+5 | 2.3446 | -0.3446 | 0.8590 | -1.3107 | +1.3107
+CHECK: hand gradient = numeric gradient; loss falls every step -> PASS

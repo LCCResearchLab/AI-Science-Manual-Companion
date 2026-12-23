@@ -1,0 +1,22 @@
+BEFORE apple-focused learning
+  apple a=0.559714, L=0.193852
+  XOR baskets (sweet, red, true, a, pred):
+    (0.0, 0.0, 0, 0.52497918747894, 1)
+    (0.0, 1.0, 1, 0.47502081252106, 0)
+    (1.0, 0.0, 1, 0.6456563062257954, 1)
+    (1.0, 1.0, 0, 0.598687660112452, 1)
+  XOR accuracy = 1/4
+
+AFTER 5 apple-only learning steps
+  apple a=0.739785, L=0.067712
+  XOR baskets (sweet, red, true, a, pred):
+    (0.0, 0.0, 0, 0.6230290481879974, 1)
+    (0.0, 1.0, 1, 0.6512106518387057, 1)
+    (1.0, 0.0, 1, 0.7762386651527026, 1)
+    (1.0, 1.0, 0, 0.7967039761931755, 1)
+  XOR accuracy = 2/4
+
+Educational conclusion:
+  Apple loss fell, but XOR accuracy need not become 4/4.
+  Reducing error on one apple does not establish general fruit competence.
+CHECK: apple loss decreased; other-fruit competence not assumed -> PASS

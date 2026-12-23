@@ -1,0 +1,2 @@
+feature_x = 0.72
+weighted_sum = 0.72

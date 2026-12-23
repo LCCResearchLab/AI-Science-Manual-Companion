@@ -1,0 +1,24 @@
+Wrote ch1_demo_results.json
+{
+  "chapter": 1,
+  "example": "redness_mean",
+  "values": [
+    0.6,
+    0.8,
+    0.7
+  ],
+  "mean": 0.7000000000000001
+}
+Verified loaded mean: 0.7000000000000001
+Wrote ch1_demo_results_changed.json
+{
+  "chapter": 1,
+  "example": "redness_mean",
+  "values": [
+    0.5,
+    0.5,
+    1.0
+  ],
+  "mean": 0.6666666666666666
+}
+Verified loaded mean: 0.6666666666666666

@@ -1,0 +1,7 @@
+values = [0.6, 0.8, 0.7]
+incorrect AI mean = 1.05
+corrected mean = 0.7000000000000001
+sample weight_kg, redness = 0.24 0.55
+incorrect AI rule = 1
+Chapter Zero rule = 0
+Verification: both AI mistakes caught by hand calculation / known rule.

@@ -1,0 +1,3 @@
+prior=0.1000
+evidence P(red)=0.3500
+posterior=0.2286

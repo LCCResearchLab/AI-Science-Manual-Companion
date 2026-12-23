@@ -1,0 +1,2 @@
+A vs B: distance = 2.8284, cosine = 1.0000
+A vs C: distance = 2.0000, cosine = 0.0000

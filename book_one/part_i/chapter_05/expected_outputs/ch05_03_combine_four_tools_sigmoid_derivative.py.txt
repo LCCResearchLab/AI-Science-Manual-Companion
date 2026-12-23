@@ -1,0 +1,6 @@
+e^(-z) = 0.786628   u = 1.786628   1/u = 0.559714   u**-1 = 0.559714
+slope of 1/u at u=1.786628:  rule -0.313279   numeric -0.313279
+slope of e^(-z) at z=0.24:   rule -0.786628   numeric -0.786628
+Combined derivative = 0.2464342801
+Numerical derivative = 0.2464342801
+Absolute error = 2.216e-12

@@ -1,0 +1,8 @@
+{'z': 0.23999999999999996, 'z_rounded': 0.24}
+z = 0.23999999999999996
+True
+changed input z = 0.19999999999999998
+rounded: 0.2
+True
+modified weight z = 0.56
+Bridge check: continuity z = 0.24, changed input z = 0.20, modified weight z = 0.56; parameters unchanged.

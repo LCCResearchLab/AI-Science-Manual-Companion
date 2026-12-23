@@ -1,0 +1,9 @@
+fair_coin: bits=1.000000 nats=0.693147 bits*ln2=0.693147
+biased_coin: bits=0.468996 nats=0.325083 bits*ln2=0.325083
+fair_die: bits=2.584963 nats=1.791759 bits*ln2=1.791759
+deterministic H=0.0
+uniform3 H=1.585
+fruit_pmf H=1.5
+values=[0, 1] var=0.25 H=1.0
+values=[0, 10] var=25.00 H=1.0
+wrong_low_entropy H=0.080793

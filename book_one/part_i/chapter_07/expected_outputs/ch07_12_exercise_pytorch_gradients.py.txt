@@ -1,0 +1,2 @@
+tensor([-0.1302, -0.1736], dtype=torch.float64)
+tensor(-0.2170, dtype=torch.float64)

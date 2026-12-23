@@ -1,0 +1,2 @@
+# Use the companion root requirements.txt.
+# numpy, matplotlib, Pillow and torch are required.

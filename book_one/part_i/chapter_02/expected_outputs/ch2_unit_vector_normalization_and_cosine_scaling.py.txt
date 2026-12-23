@@ -1,0 +1,9 @@
+cosine([1,1], [10,10]) = 1.0
+unit_u = [0.70710678 0.70710678]
+unit_v = [0.70710678 0.70710678]
+length of unit_u = 1.0
+A vs +1.0 * B: cosine = +0.7071
+A vs +10.0 * B: cosine = +0.7071
+A vs -2.0 * B: cosine = -0.7071
+A vs +0.0 * B: cosine undefined (None)
+cosine([1,1], -10 * [1,1]) = -1.0

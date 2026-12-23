@@ -1,0 +1,9 @@
+Exponential
+  Analytical: 7.38905610
+  Numerical:  7.38905610
+Base 2
+  Analytical: 2.77258872
+  Numerical:  2.77258872
+Logarithm
+  Analytical: 0.50000000
+  Numerical:  0.50000000

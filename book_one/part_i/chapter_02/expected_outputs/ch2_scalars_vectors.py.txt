@@ -1,0 +1,2 @@
+scalar redness = 0.7
+feature vector x = [0.24 0.7 ]

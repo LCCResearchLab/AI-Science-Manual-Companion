@@ -1,0 +1,7 @@
+Pythagoras: sqrt(3**2 + 4**2) = 5.0
+norm of [3, 4] = 5.0
+length_u = 0.74
+by the formula = 0.74
+length of +3 * a = 6.1847
+length of -3 * a = 6.1847
+length of +0 * a = 0.0000

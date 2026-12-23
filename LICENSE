@@ -1,0 +1,37 @@
+AI Science Manual — Educational Companion
+Licence notice
+
+Copyright (c) 2026 LCC Research Lab LLC.
+
+The educational companion is freely accessible to everyone. No purchase, registration or subscription is required.
+
+This companion uses more than one set of terms. The file-level licensing register identifies the terms for each file.
+
+1. Executable Python programs, and the companion dependency lists, are licensed under the MIT License.
+   See LICENSE-MIT.txt.
+
+2. Educational text, laboratories, questions, answers, exercises, worked solutions, figures, companion instructions and eligible original datasets are licensed under the Creative Commons Attribution-NonCommercial 4.0 International Public License.
+   See LICENSE-CC-BY-NC-4.0.txt.
+   The official licence text is not modified.
+
+3. Schools, colleges and universities, including institutions that charge tuition, receive the additional classroom permission in LICENSE-CLASSROOM-PERMISSION.md.
+   That permission adds rights. It does not change CC BY-NC 4.0.
+
+4. Expected program outputs may be reproduced, compared and shared as numerical and factual results.
+   Where an expected-output file contains original explanatory wording protected by copyright, that wording is licensed under CC BY-NC 4.0.
+   See LICENSE-EXPECTED-OUTPUTS.md.
+
+5. Recorded research evidence remains freely accessible under the permission in LICENSE-RECORDED-EVIDENCE.md.
+   Those files are not licensed under MIT and are not licensed under CC BY-NC 4.0.
+   Readers may download them, use them to study and check the companion experiments, and quote the recorded numerical results with attribution.
+   All other rights in those files remain reserved to LCC Research Lab LLC.
+
+6. The complete AI Science Manual is a separate commercial publication.
+   © 2026 LCC Research Lab LLC. All rights reserved.
+   The companion licences do not license the Manual.
+
+Third-party software and cited third-party works keep their own rights and licences. NumPy, Matplotlib, Pillow, PyTorch and the Python standard library are not relicensed by this companion.
+
+Publicly available does not mean public domain.
+
+This notice is not legal advice.

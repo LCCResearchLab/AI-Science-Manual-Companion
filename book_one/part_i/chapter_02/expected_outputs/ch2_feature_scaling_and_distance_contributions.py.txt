@@ -1,0 +1,3 @@
+kilograms        distance = 0.228254   mass share = 23.2246%
+grams            distance = 110.000182   mass share = 99.9997%
+normalized mass  distance = 0.297321   mass share = 54.7511%

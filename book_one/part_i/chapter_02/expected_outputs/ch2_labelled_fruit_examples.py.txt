@@ -1,0 +1,4 @@
+red apple    features=[0.24 0.7 ] label y*=1
+green apple  features=[0.2  0.15] label y*=1
+banana       features=[0.12 0.05] label y*=0
+lemon        features=[0.1  0.02] label y*=0

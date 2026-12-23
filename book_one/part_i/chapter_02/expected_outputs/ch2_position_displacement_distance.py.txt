@@ -1,0 +1,4 @@
+displacement from A to B = 5
+displacement from B to A = -5
+distance A to B = 5
+distance B to A = 5

@@ -1,0 +1,4 @@
+W[2, 0] = 0.0
+W[1] = [0.2 0.8]
+W[:, 0] = [1.  0.2 0. ]
+parameters for 4 neurons x 3 inputs = 16

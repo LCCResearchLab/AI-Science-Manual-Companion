@@ -1,0 +1,8 @@
+cosine_similarity(A, B) = 0.7071067811865475
+cosine_similarity(A, zero) = None
+A vs B: cosine = 0.7071, angle = 45.00 degrees
+A vs perpendicular: cosine = 0.0000, angle = 90.00 degrees
+A vs A itself: cosine = 1.0000, angle = 0.00 degrees
+A vs zero: undefined (None)
+tiny roundoff 1.0000000000000002 -> 0.0 degrees
+cosine 1.5 rejected: cosine far outside [-1, 1]: a real error, not roundoff

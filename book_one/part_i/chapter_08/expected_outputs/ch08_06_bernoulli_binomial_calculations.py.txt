@@ -1,0 +1,4 @@
+Bernoulli(p=0.7): mean=0.7  variance=0.2100  sd=0.4583
+Binomial(n=100, p=0.85): P(X <= 60) = 1.187706e-09
+Interpretation: 60/100 is extremely unlikely if true p were 85%.
+STATUS: educational demonstration — Chapter Eight

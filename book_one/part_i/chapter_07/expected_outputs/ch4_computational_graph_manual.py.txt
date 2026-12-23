@@ -1,0 +1,45 @@
+FORWARD PASS (store every node)
+  p1 = 0.300000
+  p2 = -0.160000
+   s = 0.140000
+   z = 0.240000
+   a = 0.559714
+   e = -0.440286
+   L = 0.193852
+
+LOCAL SLOPES (each node only knows its own rule)
+     dL/de = -0.880573
+     de/da = 1.000000
+     da/dz = 0.246434
+     dz/ds = 1.000000
+     dz/db = 1.000000
+    ds/dp1 = 1.000000
+    ds/dp2 = 1.000000
+   dp1/dw1 = 0.600000
+   dp2/dw2 = 0.800000
+
+BACKWARD PASS (multiply local slopes from L toward each weight)
+  dL/dL  = +1.000000
+  dL/de  = -0.880573
+  dL/da  = -0.880573
+  dL/dz  = -0.217003
+  dL/ds  = -0.217003
+  dL/db  = -0.217003
+  dL/dp1 = -0.217003
+  dL/dp2 = -0.217003
+  dL/dw1 = -0.130202
+  dL/dw2 = -0.173603
+
+CHECK against central finite differences (h = 1e-6)
+  dL/dw1: graph = -0.1302019799, finite difference = -0.1302019799, |diff| = 1.2e-11
+  dL/dw2: graph = -0.1736026398, finite difference = -0.1736026398, |diff| = 3.0e-11
+  dL/db: graph = -0.2170032998, finite difference = -0.2170032998, |diff| = 6.4e-12
+
+PREVIEW: one update with eta = 1.0 (w <- w - eta * dL/dw)
+  w1: 0.500000 -> 0.630202
+  w2: -0.200000 -> -0.026397
+  b : 0.100000 -> 0.317003
+  z : 0.240000 -> 0.674007
+  a : 0.559714 -> 0.662400
+  L : 0.193852 -> 0.113974
+CHECK: hand graph gradients match finite differences; loss decreased -> PASS

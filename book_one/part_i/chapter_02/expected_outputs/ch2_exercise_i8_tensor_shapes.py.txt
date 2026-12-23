@@ -1,0 +1,4 @@
+size = 24
+T[0] shape = (3, 2)
+reshape (6, 4): (6, 4)
+reshape (5, 5) fails with ValueError

@@ -1,0 +1,7 @@
+scalar shape: ()  axes: 0
+vector shape: (2,)  axes: 1
+row shape: (1, 2)  axes: 2
+column shape: (2, 1)  axes: 2
+column array =
+[[0.6]
+ [0.8]]

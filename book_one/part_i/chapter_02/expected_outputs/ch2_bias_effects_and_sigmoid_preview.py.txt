@@ -1,0 +1,8 @@
+vary redness, normalized mass fixed at 0.6:
+  redness 0.6 -> z = 0.28
+  redness 0.8 -> z = 0.24
+  redness 1.0 -> z = 0.20
+vary normalized mass, redness fixed at 0.8:
+  normalized mass 0.5 -> z = 0.19
+  normalized mass 0.6 -> z = 0.24
+  normalized mass 0.7 -> z = 0.29

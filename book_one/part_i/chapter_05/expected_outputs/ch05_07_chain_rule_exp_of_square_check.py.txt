@@ -1,0 +1,9 @@
+x=-1.0
+Analytical: -5.43656366
+Numerical:  -5.43656366
+x= 0.0
+Analytical: 0.00000000
+Numerical:  0.00000000
+x= 1.0
+Analytical: 5.43656366
+Numerical:  5.43656366

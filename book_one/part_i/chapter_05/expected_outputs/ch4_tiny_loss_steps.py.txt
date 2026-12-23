@@ -1,0 +1,26 @@
+Reading the slope: what should the weight do?
+w | L(w) | L'(w) | weight should
+1.0 | 4.00 | -4.00 | Increase
+2.0 | 1.00 | -2.00 | Increase
+3.0 | 0.00 | +0.00 | Stay (minimum)
+4.0 | 1.00 | +2.00 | Decrease
+5.0 | 4.00 | +4.00 | Decrease
+
+Gradient descent from w = 1.0 with learning rate eta = 0.1
+step | w | L(w) | L'(w) | eta * L'(w) | next w
+0 | 1.000000 | 4.000000 | -4.000000 | -0.400000 | 1.400000
+1 | 1.400000 | 2.560000 | -3.200000 | -0.320000 | 1.720000
+2 | 1.720000 | 1.638400 | -2.560000 | -0.256000 | 1.976000
+3 | 1.976000 | 1.048576 | -2.048000 | -0.204800 | 2.180800
+4 | 2.180800 | 0.671089 | -1.638400 | -0.163840 | 2.344640
+5 | 2.344640 | 0.429497 | -1.310720 | -0.131072 | 2.475712
+after 30 steps: w = 2.997524, L = 6.13e-06
+
+Learning-rate experiment (10 steps from w = 1.0)
+eta | w after 10 steps | L after 10 steps | behaviour
+0.01 | 1.365854 | 2.670432 | converges
+0.1 | 2.785252 | 0.046117 | converges
+0.5 | 3.000000 | 0.000000 | lands on minimum in one step
+1 | 1.000000 | 4.000000 | bounces forever (1 <-> 5)
+1.1 | -9.383473 | 153.350400 | diverges
+CHECK: hand table and code agree; distance to minimum shrinks by 0.8 per step -> PASS

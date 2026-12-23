@@ -1,0 +1,4 @@
+x=0.24
+expansion_derivative=5.9200000000
+chain_rule_derivative=5.9200000000
+central_difference=5.9200000000

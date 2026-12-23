@@ -1,0 +1,8 @@
+scalar         shape=() size=1
+vector         shape=(3,) size=3
+matrix         shape=(2, 3) size=6
+3-axis tensor  shape=(3, 2, 3) size=18
+3 x 2 x 3 = 18
+first matrix slice T[0] =
+ [[0 1 2]
+ [3 4 5]]

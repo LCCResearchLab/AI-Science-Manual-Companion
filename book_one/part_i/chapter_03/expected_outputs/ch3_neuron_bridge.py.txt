@@ -1,0 +1,9 @@
+L3.12 continuity bridge laboratory — verification supplement V2
+Independent Decimal-derived references — inference with fixed parameters (NOT training).
+
+parameters unchanged by inference? True
+untrained: banana sigmoid higher than apple? True
+apple sigmoid percent 55.97%
+apple  x_neuron=[0.6, 0.8]  z=0.24  ReLU=0.24  sigmoid=0.5597  tanh=0.2355
+banana x_neuron=[0.5, 0.0]  z=0.35  ReLU=0.35  sigmoid=0.5866  tanh=0.3364
+L3.12 V2 assertions PASS

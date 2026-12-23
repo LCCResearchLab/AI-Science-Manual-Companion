@@ -1,0 +1,19 @@
+A =
+ [[1. 2.]
+ [3. 4.]]
+B =
+ [[0. 1.]
+ [1. 0.]]
+AB =
+ [[2. 1.]
+ [4. 3.]]
+BA =
+ [[3. 4.]
+ [1. 2.]]
+AB equals BA? False
+A(Bx) equals (AB)x? True
+C shape (2, 3) @ D shape (3, 2) -> CD shape (2, 2)
+CD =
+ [[3. 2.]
+ [1. 1.]]
+DC shape = (3, 3)

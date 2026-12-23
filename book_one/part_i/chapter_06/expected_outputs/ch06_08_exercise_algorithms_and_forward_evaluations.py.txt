@@ -1,0 +1,5 @@
+B: g=-0.250000  params=(0.150000, 0.200000, 0.250000)  L=0.142537  forward evaluations=1
+   A step 1: g=-0.250000
+   A step 2: g=-0.238275
+   A step 3: g=-0.216635
+A: params=(0.150000, 0.190620, 0.216635)  L=0.149918  forward evaluations=3

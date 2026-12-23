@@ -1,0 +1,4 @@
+ 30 degrees = 0.5236 radians, cos = +0.8660
+ 60 degrees = 1.0472 radians, cos = +0.5000
+120 degrees = 2.0944 radians, cos = -0.5000
+wrong: math.cos(60) = -0.9524

@@ -1,0 +1,11 @@
+features: normalized mass (range 0.10-0.60 kg, clipped), redness score 0-1
+untrained continuity neuron (decide apple if score > 50%):
+  Apple         z = 0.24  apple score = 55.97%  decision = 1  label = 1
+  Banana        z = 0.35  apple score = 58.66%  decision = 1  label = 0
+  Orange        z = 0.28  apple score = 56.95%  decision = 1  label = 0
+  Another apple z = 0.12  apple score = 53.00%  decision = 1  label = 1
+untrained correct: 2 of 4
+training stopped after epoch 3
+final w = [-0.2  0.8]  b = -0.5
+boundary: x2 = 0.250 * x1 + 0.625
+unseen [0.55 0.85]: z = +0.07 -> prediction 1

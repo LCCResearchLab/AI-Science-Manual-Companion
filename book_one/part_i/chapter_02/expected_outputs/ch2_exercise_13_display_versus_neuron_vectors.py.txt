@@ -1,0 +1,6 @@
+same vector? False
+shape check passes for x_neuron?  True
+shape check passes for x_display? True
+z from x_neuron  = 0.24 (the continuity score)
+z from x_display = 0.08 (WRONG input: never done in this Manual)
+normalize_mass(0.24) = 0.28 (not 0.6)

@@ -1,0 +1,14 @@
+ch4_apple_neuron_loss.py PASS
+ch4_apple_other_fruits_verification.py PASS
+ch4_apple_vs_other_fruits.py PASS
+ch4_autograd_match.py PASS
+ch4_chain_rule_numeric.py PASS
+ch4_computational_graph_manual.py PASS
+ch4_finite_difference_check.py PASS
+ch4_neuron_learning_preview.py PASS
+ch4_neuron_partials.py PASS
+ch4_sigmoid_slope.py PASS
+ch4_speed_secant_tangent.py PASS
+ch4_tiny_gradient.py PASS
+ch4_tiny_loss_steps.py PASS
+aggregate 13/13 PASS

@@ -1,0 +1,6 @@
+u - v = [-0.11 -0.2 ]
+distance u to v = 0.2282542442102666
+distance v to u = 0.2282542442102666
+symmetric? True
+never negative? True
+distance apple to tomato = 0.0

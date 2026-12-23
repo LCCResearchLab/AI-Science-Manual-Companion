@@ -1,0 +1,12 @@
+Self-information I(p) = -log2(p) 
+  p=0.500  I=1.000 bits
+  p=0.250  I=2.000 bits
+  p=0.125  I=3.000 bits
+Binary entropy h2(p):
+  p=0.50  h2=1.000000 bits
+  p=0.90  h2=0.468996 bits
+  p=0.62  h2=0.958042 bits
+Fair die H = 2.584962500721156 bits  (= log2(6))
+Ch3 soft scores 0.5349/0.4651  H = 0.996483 bits
+Entropy measures uncertainty in a distribution — not knowledge in network weights.
+STATUS: educational demonstration — Chapter Nine

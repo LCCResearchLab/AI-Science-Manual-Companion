@@ -1,0 +1,5 @@
+E[die]=3.5
+E[Bernoulli(0.7)]=0.7
+E[Binomial(20,0.5)]=10.0
+E[uniform mass]=150.0 grams
+average loss=0.30

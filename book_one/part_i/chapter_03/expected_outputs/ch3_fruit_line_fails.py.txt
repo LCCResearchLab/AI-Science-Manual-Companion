@@ -1,0 +1,7 @@
+example_3of4_params w1,w2,b = 1.0 1.0 -0.5
+example_3of4_accuracy = 3 / 4
+  x=(0.0, 0.0) z=-0.5 pred=0 true=0
+  x=(0.0, 1.0) z=0.5 pred=1 true=1
+  x=(1.0, 0.0) z=0.5 pred=1 true=1
+  x=(1.0, 1.0) z=1.5 pred=1 true=0
+grid_best_accuracy = 3 / 4  (illustration only)

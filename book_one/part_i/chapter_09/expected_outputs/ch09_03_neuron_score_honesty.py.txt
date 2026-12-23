@@ -1,0 +1,7 @@
+continuity w=[0.5, -0.2] b=0.1
+apple  x=[0.6, 0.8]  z=0.24  sigma=0.559714
+banana x=[0.5, 0.0]  z=0.35  sigma=0.586618
+untrained: banana sigma > apple sigma? True
+Honesty: sigma(z) is a smooth score in (0,1), not automatically a calibrated
+real-world probability that the fruit is an apple.
+STATUS: educational demonstration — Chapter Nine

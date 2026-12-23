@@ -1,0 +1,469 @@
+path,terms
+ATTRIBUTION.md,Licence notice
+CHANGELOG.md,Licence notice
+LICENSE,Licence notice
+LICENSE-CC-BY-NC-4.0.txt,Licence notice
+LICENSE-CLASSROOM-PERMISSION.md,Licence notice
+LICENSE-EXPECTED-OUTPUTS.md,Licence notice
+LICENSE-MIT.txt,Licence notice
+LICENSE-RECORDED-EVIDENCE.md,Licence notice
+LICENSING_REGISTER.csv,Licence notice
+LICENSING_REGISTER.md,Licence notice
+README.md,Licence notice
+book_one/part_i/chapter_00/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_00/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_00/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_00/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_00/preserved/CHAPTER_ZERO_COMPLETE_EXERCISE_BANK_V4_3.md,CC BY-NC 4.0
+book_one/part_i/chapter_00/preserved/CHAPTER_ZERO_COMPLETE_EXERCISE_SOLUTIONS_V4_3.md,CC BY-NC 4.0
+book_one/part_i/chapter_00/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_00/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_00/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_01/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_01/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_01/datasets/ch1_demo_results.json,CC BY-NC 4.0
+book_one/part_i/chapter_01/datasets/ch1_demo_results_changed.json,CC BY-NC 4.0
+book_one/part_i/chapter_01/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_01/expected_outputs/ch0_rules_vs_learning.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch0_rules_vs_learning_reader.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_add_function.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_ai_incorrect_code.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_first_program.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_hand_math_vs_python.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_loop_trace.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_neural_bridge.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_numpy_intro.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_reproduce_ch0.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_reproduce_ch0_identified.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/expected_outputs/ch1_save_results.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_01/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_01/python/ch0_rules_vs_learning.py,MIT License
+book_one/part_i/chapter_01/python/ch0_rules_vs_learning_reader.py,MIT License
+book_one/part_i/chapter_01/python/ch1_add_function.py,MIT License
+book_one/part_i/chapter_01/python/ch1_ai_incorrect_code.py,MIT License
+book_one/part_i/chapter_01/python/ch1_first_program.py,MIT License
+book_one/part_i/chapter_01/python/ch1_hand_math_vs_python.py,MIT License
+book_one/part_i/chapter_01/python/ch1_loop_trace.py,MIT License
+book_one/part_i/chapter_01/python/ch1_neural_bridge.py,MIT License
+book_one/part_i/chapter_01/python/ch1_numpy_intro.py,MIT License
+book_one/part_i/chapter_01/python/ch1_reproduce_ch0.py,MIT License
+book_one/part_i/chapter_01/python/ch1_reproduce_ch0_identified.py,MIT License
+book_one/part_i/chapter_01/python/ch1_save_results.py,MIT License
+book_one/part_i/chapter_01/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_01/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_01/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_02/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_02/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_02/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_02/expected_outputs/ch2_angles_radians_cosine.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_bias_effects_and_sigmoid_preview.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_bias_label_and_squared_loss.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_binary_and_multiclass_classification.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_complete_neuron_components.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_cosine_magnitude_invariance.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_cosine_similarity.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_cosine_to_angle.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_cosine_validation_and_roundoff.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_dimension_mismatch.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_distance_vs_cosine_similarity.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_dot_product.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_elementwise_vs_matrix_multiplication.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_euclidean_distance_and_properties.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_euclidean_norm_and_scalar_scaling.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_01_fruit_feature_vector.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_02_scalars_vectors_matrices_tensors.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_03_vector_arithmetic.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_13_display_versus_neuron_vectors.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_14_feature_sufficiency.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_15_training_versus_inference.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_16_sigmoid_behaviour.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_17_competing_objectives.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_18_final_integrative_laboratory.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_i1_displacement_and_distance.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_i2_radians_and_cosines.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_i3_reversed_inputs.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_i4_matrix_indexing.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_i5_euclidean_length.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_i6_vector_operations.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_i7_rectangular_product.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_i8_tensor_shapes.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_exercise_i9_cosine_similarity_scaling.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_feature_scaling.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_feature_scaling_and_distance_contributions.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_feature_sufficiency.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_floating_point_tolerance_demo.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_fruit_feature_vector.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_high_cosine_hidden_component_change.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_input_definitions_and_normalization.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_labelled_fruit_examples.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_length_distance.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_matmul.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_matrix_matrix_multiplication.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_matrix_rows_columns_and_indexing.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_matrix_vector_and_affine_layer.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_matrix_vector_dimension_mismatch.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_minmax_normalization_clipping.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_neuron_decision_boundary.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_perceptron_evaluation_and_inference.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_perceptron_training_full_history.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_position_displacement_distance.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_positive_negative_weight_effects.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_powers_and_square_roots.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_redness_measurement.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_scalars_vectors.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_star_vs_at.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_tensor_orders_and_shapes.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_tensor_reshape_constraints.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_three_types_of_multiplication.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_unit_vector_normalization_and_cosine_scaling.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_vector_addition_subtraction_scaling.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_vector_component_order.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_vector_dimension_and_array_shape.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_vector_indexing_and_embedding_placeholder.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_vector_ops.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/ch2_weighted_sum_bias_continuity.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/km_m1_transpose.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/km_m2_trigonometry_rotation.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/km_m3_normalization.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/expected_outputs/km_m6_broadcasting_tensors.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_02/figures/ch2_v36_fig27_independent_vectors.png,CC BY-NC 4.0
+book_one/part_i/chapter_02/figures/ch2_v36_fig31_sigmoid_preview.png,CC BY-NC 4.0
+book_one/part_i/chapter_02/figures/ch2_v36_fig32_competing_loss_objectives.png,CC BY-NC 4.0
+book_one/part_i/chapter_02/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_02/python/ch2_angles_radians_cosine.py,MIT License
+book_one/part_i/chapter_02/python/ch2_bias_effects_and_sigmoid_preview.py,MIT License
+book_one/part_i/chapter_02/python/ch2_bias_label_and_squared_loss.py,MIT License
+book_one/part_i/chapter_02/python/ch2_binary_and_multiclass_classification.py,MIT License
+book_one/part_i/chapter_02/python/ch2_complete_neuron_components.py,MIT License
+book_one/part_i/chapter_02/python/ch2_cosine_magnitude_invariance.py,MIT License
+book_one/part_i/chapter_02/python/ch2_cosine_similarity.py,MIT License
+book_one/part_i/chapter_02/python/ch2_cosine_to_angle.py,MIT License
+book_one/part_i/chapter_02/python/ch2_cosine_validation_and_roundoff.py,MIT License
+book_one/part_i/chapter_02/python/ch2_dimension_mismatch.py,MIT License
+book_one/part_i/chapter_02/python/ch2_distance_vs_cosine_similarity.py,MIT License
+book_one/part_i/chapter_02/python/ch2_dot_product.py,MIT License
+book_one/part_i/chapter_02/python/ch2_elementwise_vs_matrix_multiplication.py,MIT License
+book_one/part_i/chapter_02/python/ch2_euclidean_distance_and_properties.py,MIT License
+book_one/part_i/chapter_02/python/ch2_euclidean_norm_and_scalar_scaling.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_01_fruit_feature_vector.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_02_scalars_vectors_matrices_tensors.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_03_vector_arithmetic.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_13_display_versus_neuron_vectors.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_14_feature_sufficiency.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_15_training_versus_inference.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_16_sigmoid_behaviour.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_17_competing_objectives.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_18_final_integrative_laboratory.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_i1_displacement_and_distance.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_i2_radians_and_cosines.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_i3_reversed_inputs.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_i4_matrix_indexing.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_i5_euclidean_length.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_i6_vector_operations.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_i7_rectangular_product.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_i8_tensor_shapes.py,MIT License
+book_one/part_i/chapter_02/python/ch2_exercise_i9_cosine_similarity_scaling.py,MIT License
+book_one/part_i/chapter_02/python/ch2_feature_scaling.py,MIT License
+book_one/part_i/chapter_02/python/ch2_feature_scaling_and_distance_contributions.py,MIT License
+book_one/part_i/chapter_02/python/ch2_feature_sufficiency.py,MIT License
+book_one/part_i/chapter_02/python/ch2_floating_point_tolerance_demo.py,MIT License
+book_one/part_i/chapter_02/python/ch2_fruit_feature_vector.py,MIT License
+book_one/part_i/chapter_02/python/ch2_high_cosine_hidden_component_change.py,MIT License
+book_one/part_i/chapter_02/python/ch2_input_definitions_and_normalization.py,MIT License
+book_one/part_i/chapter_02/python/ch2_labelled_fruit_examples.py,MIT License
+book_one/part_i/chapter_02/python/ch2_length_distance.py,MIT License
+book_one/part_i/chapter_02/python/ch2_matmul.py,MIT License
+book_one/part_i/chapter_02/python/ch2_matrix_matrix_multiplication.py,MIT License
+book_one/part_i/chapter_02/python/ch2_matrix_rows_columns_and_indexing.py,MIT License
+book_one/part_i/chapter_02/python/ch2_matrix_vector_and_affine_layer.py,MIT License
+book_one/part_i/chapter_02/python/ch2_matrix_vector_dimension_mismatch.py,MIT License
+book_one/part_i/chapter_02/python/ch2_minmax_normalization_clipping.py,MIT License
+book_one/part_i/chapter_02/python/ch2_neuron_decision_boundary.py,MIT License
+book_one/part_i/chapter_02/python/ch2_perceptron_evaluation_and_inference.py,MIT License
+book_one/part_i/chapter_02/python/ch2_perceptron_training_full_history.py,MIT License
+book_one/part_i/chapter_02/python/ch2_position_displacement_distance.py,MIT License
+book_one/part_i/chapter_02/python/ch2_positive_negative_weight_effects.py,MIT License
+book_one/part_i/chapter_02/python/ch2_powers_and_square_roots.py,MIT License
+book_one/part_i/chapter_02/python/ch2_redness_measurement.py,MIT License
+book_one/part_i/chapter_02/python/ch2_scalars_vectors.py,MIT License
+book_one/part_i/chapter_02/python/ch2_star_vs_at.py,MIT License
+book_one/part_i/chapter_02/python/ch2_tensor_orders_and_shapes.py,MIT License
+book_one/part_i/chapter_02/python/ch2_tensor_reshape_constraints.py,MIT License
+book_one/part_i/chapter_02/python/ch2_three_types_of_multiplication.py,MIT License
+book_one/part_i/chapter_02/python/ch2_unit_vector_normalization_and_cosine_scaling.py,MIT License
+book_one/part_i/chapter_02/python/ch2_vector_addition_subtraction_scaling.py,MIT License
+book_one/part_i/chapter_02/python/ch2_vector_component_order.py,MIT License
+book_one/part_i/chapter_02/python/ch2_vector_dimension_and_array_shape.py,MIT License
+book_one/part_i/chapter_02/python/ch2_vector_indexing_and_embedding_placeholder.py,MIT License
+book_one/part_i/chapter_02/python/ch2_vector_ops.py,MIT License
+book_one/part_i/chapter_02/python/ch2_weighted_sum_bias_continuity.py,MIT License
+book_one/part_i/chapter_02/python/km_m1_transpose.py,MIT License
+book_one/part_i/chapter_02/python/km_m2_trigonometry_rotation.py,MIT License
+book_one/part_i/chapter_02/python/km_m3_normalization.py,MIT License
+book_one/part_i/chapter_02/python/km_m6_broadcasting_tensors.py,MIT License
+book_one/part_i/chapter_02/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_02/quizzes/review_questions.md,CC BY-NC 4.0
+book_one/part_i/chapter_02/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_02/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_03/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_03/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_03/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_03/expected_outputs/ch3_activation_compare.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_affine_composition.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_euler_compounding.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_euler_exponents.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_exp_log_inverse.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_fruit_line_fails.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_function_machine.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_linear_vs_affine.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_neuron_bridge.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_nonlinear_fruit_net.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_sigmoid_saturation.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/expected_outputs/ch3_soft_scores.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_03/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_03/python/ch3_activation_compare.py,MIT License
+book_one/part_i/chapter_03/python/ch3_affine_composition.py,MIT License
+book_one/part_i/chapter_03/python/ch3_euler_compounding.py,MIT License
+book_one/part_i/chapter_03/python/ch3_euler_exponents.py,MIT License
+book_one/part_i/chapter_03/python/ch3_exp_log_inverse.py,MIT License
+book_one/part_i/chapter_03/python/ch3_fruit_line_fails.py,MIT License
+book_one/part_i/chapter_03/python/ch3_function_machine.py,MIT License
+book_one/part_i/chapter_03/python/ch3_linear_vs_affine.py,MIT License
+book_one/part_i/chapter_03/python/ch3_neuron_bridge.py,MIT License
+book_one/part_i/chapter_03/python/ch3_nonlinear_fruit_net.py,MIT License
+book_one/part_i/chapter_03/python/ch3_sigmoid_saturation.py,MIT License
+book_one/part_i/chapter_03/python/ch3_soft_scores.py,MIT License
+book_one/part_i/chapter_03/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_03/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_03/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_04/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_04/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_04/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_04/expected_outputs/ch4_finite_difference_check.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_04/expected_outputs/ch4_neuron_partials.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_04/expected_outputs/ch4_speed_secant_tangent.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_04/laboratories/LABORATORY_INSTRUCTIONS.md,CC BY-NC 4.0
+book_one/part_i/chapter_04/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_04/python/ch4_finite_difference_check.py,MIT License
+book_one/part_i/chapter_04/python/ch4_neuron_partials.py,MIT License
+book_one/part_i/chapter_04/python/ch4_speed_secant_tangent.py,MIT License
+book_one/part_i/chapter_04/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_04/requirements.txt,MIT License
+book_one/part_i/chapter_04/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_04/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_05/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_05/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_05/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_05/expected_outputs/ch05_01_one_weight_training.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_02_prediction_label_and_loss.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_03_combine_four_tools_sigmoid_derivative.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_04_numerical_check_polynomial_derivative.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_05_reciprocal_difference_quotient.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_06_chain_rule_composition_check.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_07_chain_rule_exp_of_square_check.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_08_negative_power_rule_check.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_09_reciprocal_function_check.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_10_exponential_and_logarithm_derivatives.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_11_exponential_slope_and_predicted_change.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_12_apple_loss_one_derivative.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_13_chain_rule_comparison.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_14_apple_loss_gradient_verification.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_15_exercise_apple_loss_gradient.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch05_16_exercise_numerical_check_of_gradient.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch4_apple_loss_gradient_numeric.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch4_apple_neuron_loss.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch4_chain_rule_numeric.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/expected_outputs/ch4_tiny_loss_steps.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_05/laboratories/LABORATORY_INSTRUCTIONS.md,CC BY-NC 4.0
+book_one/part_i/chapter_05/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_05/python/ch05_01_one_weight_training.py,MIT License
+book_one/part_i/chapter_05/python/ch05_02_prediction_label_and_loss.py,MIT License
+book_one/part_i/chapter_05/python/ch05_03_combine_four_tools_sigmoid_derivative.py,MIT License
+book_one/part_i/chapter_05/python/ch05_04_numerical_check_polynomial_derivative.py,MIT License
+book_one/part_i/chapter_05/python/ch05_05_reciprocal_difference_quotient.py,MIT License
+book_one/part_i/chapter_05/python/ch05_06_chain_rule_composition_check.py,MIT License
+book_one/part_i/chapter_05/python/ch05_07_chain_rule_exp_of_square_check.py,MIT License
+book_one/part_i/chapter_05/python/ch05_08_negative_power_rule_check.py,MIT License
+book_one/part_i/chapter_05/python/ch05_09_reciprocal_function_check.py,MIT License
+book_one/part_i/chapter_05/python/ch05_10_exponential_and_logarithm_derivatives.py,MIT License
+book_one/part_i/chapter_05/python/ch05_11_exponential_slope_and_predicted_change.py,MIT License
+book_one/part_i/chapter_05/python/ch05_12_apple_loss_one_derivative.py,MIT License
+book_one/part_i/chapter_05/python/ch05_13_chain_rule_comparison.py,MIT License
+book_one/part_i/chapter_05/python/ch05_14_apple_loss_gradient_verification.py,MIT License
+book_one/part_i/chapter_05/python/ch05_15_exercise_apple_loss_gradient.py,MIT License
+book_one/part_i/chapter_05/python/ch05_16_exercise_numerical_check_of_gradient.py,MIT License
+book_one/part_i/chapter_05/python/ch4_apple_loss_gradient_numeric.py,MIT License
+book_one/part_i/chapter_05/python/ch4_apple_neuron_loss.py,MIT License
+book_one/part_i/chapter_05/python/ch4_chain_rule_numeric.py,MIT License
+book_one/part_i/chapter_05/python/ch4_tiny_loss_steps.py,MIT License
+book_one/part_i/chapter_05/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_05/requirements.txt,MIT License
+book_one/part_i/chapter_05/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_05/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_06/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_06/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_06/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_06/expected_outputs/ch06_01_two_parameter_descent.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch06_02_learning_signal_strength.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch06_03_one_round_two_algorithms.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch06_04_coordinate_versus_gradient_descent.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch06_05_inverse_problem_three_examples.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch06_06_determinants_and_cramer_rule.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch06_07_exercise_one_update.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch06_08_exercise_algorithms_and_forward_evaluations.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch06_09_exercise_fourth_labeled_example.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch4_coord_vs_grad_descent_demo.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch4_inverse_banana_elimination_demo.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch4_inverse_weight_ambiguity_demo.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/expected_outputs/ch4_tiny_gradient.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_06/laboratories/LABORATORY_INSTRUCTIONS.md,CC BY-NC 4.0
+book_one/part_i/chapter_06/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_06/python/ch06_01_two_parameter_descent.py,MIT License
+book_one/part_i/chapter_06/python/ch06_02_learning_signal_strength.py,MIT License
+book_one/part_i/chapter_06/python/ch06_03_one_round_two_algorithms.py,MIT License
+book_one/part_i/chapter_06/python/ch06_04_coordinate_versus_gradient_descent.py,MIT License
+book_one/part_i/chapter_06/python/ch06_05_inverse_problem_three_examples.py,MIT License
+book_one/part_i/chapter_06/python/ch06_06_determinants_and_cramer_rule.py,MIT License
+book_one/part_i/chapter_06/python/ch06_07_exercise_one_update.py,MIT License
+book_one/part_i/chapter_06/python/ch06_08_exercise_algorithms_and_forward_evaluations.py,MIT License
+book_one/part_i/chapter_06/python/ch06_09_exercise_fourth_labeled_example.py,MIT License
+book_one/part_i/chapter_06/python/ch4_coord_vs_grad_descent_demo.py,MIT License
+book_one/part_i/chapter_06/python/ch4_inverse_banana_elimination_demo.py,MIT License
+book_one/part_i/chapter_06/python/ch4_inverse_weight_ambiguity_demo.py,MIT License
+book_one/part_i/chapter_06/python/ch4_tiny_gradient.py,MIT License
+book_one/part_i/chapter_06/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_06/requirements.txt,MIT License
+book_one/part_i/chapter_06/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_06/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/expected_outputs/ch07_01_scalar_graph_forward_and_backward.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_02_pytorch_scalar_derivative.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_03_pytorch_apple_example.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_04_second_backward_raises_error.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_05_gradient_accumulation.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_06_retained_graph.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_07_manual_update_loop.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_08_optimizer_update_loop.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_09_four_roles_of_software.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_10_sigmoid_slope_table.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_11_pure_python_learning_program.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch07_12_exercise_pytorch_gradients.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_apple_neuron_loss.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_apple_other_fruits_verification.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_apple_vs_other_fruits.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_autograd_match.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_bridge_toward_networks_demo.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_chain_rule_numeric.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_computational_graph_manual.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_finite_difference_check.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_neuron_learning_preview.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/ch4_sigmoid_slope.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/expected_outputs/run_ch4_exercise15_aggregate.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_07/laboratories/LABORATORY_INSTRUCTIONS.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/python/ch07_01_scalar_graph_forward_and_backward.py,MIT License
+book_one/part_i/chapter_07/python/ch07_02_pytorch_scalar_derivative.py,MIT License
+book_one/part_i/chapter_07/python/ch07_03_pytorch_apple_example.py,MIT License
+book_one/part_i/chapter_07/python/ch07_04_second_backward_raises_error.py,MIT License
+book_one/part_i/chapter_07/python/ch07_05_gradient_accumulation.py,MIT License
+book_one/part_i/chapter_07/python/ch07_06_retained_graph.py,MIT License
+book_one/part_i/chapter_07/python/ch07_07_manual_update_loop.py,MIT License
+book_one/part_i/chapter_07/python/ch07_08_optimizer_update_loop.py,MIT License
+book_one/part_i/chapter_07/python/ch07_09_four_roles_of_software.py,MIT License
+book_one/part_i/chapter_07/python/ch07_10_sigmoid_slope_table.py,MIT License
+book_one/part_i/chapter_07/python/ch07_11_pure_python_learning_program.py,MIT License
+book_one/part_i/chapter_07/python/ch07_12_exercise_pytorch_gradients.py,MIT License
+book_one/part_i/chapter_07/python/ch4_apple_neuron_loss.py,MIT License
+book_one/part_i/chapter_07/python/ch4_apple_other_fruits_verification.py,MIT License
+book_one/part_i/chapter_07/python/ch4_apple_vs_other_fruits.py,MIT License
+book_one/part_i/chapter_07/python/ch4_autograd_match.py,MIT License
+book_one/part_i/chapter_07/python/ch4_bridge_toward_networks_demo.py,MIT License
+book_one/part_i/chapter_07/python/ch4_chain_rule_numeric.py,MIT License
+book_one/part_i/chapter_07/python/ch4_computational_graph_manual.py,MIT License
+book_one/part_i/chapter_07/python/ch4_finite_difference_check.py,MIT License
+book_one/part_i/chapter_07/python/ch4_neuron_learning_preview.py,MIT License
+book_one/part_i/chapter_07/python/ch4_sigmoid_slope.py,MIT License
+book_one/part_i/chapter_07/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/requirements.txt,MIT License
+book_one/part_i/chapter_07/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/verification/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_07/verification/SEALED_SCRIPT_INVENTORY.json,"Recorded-evidence permission: download, study, check and quote recorded numbers with attribution; other rights reserved to LCC Research Lab LLC"
+book_one/part_i/chapter_07/verification/run_ch4_exercise15_aggregate.py,MIT License
+book_one/part_i/chapter_08/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_08/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_08/educational_collection.md,CC BY-NC 4.0
+book_one/part_i/chapter_08/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_08/expected_outputs/ch08_01_observed_proportions.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_02_die_sample_space.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_03_conditional_probability.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_04_bayes_fruit_update.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_05_uniform_density.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_06_bernoulli_binomial_calculations.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_07_sample_mean_and_accuracy.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_08_expected_value_checks.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_09_population_and_sample_variance.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_10_variance_checks.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_11_coin_and_die_frequencies.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_12_wilson_recorded_confirmation_counts.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_13_paired_format_counts.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_14_exact_paired_discordant_counts.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_15_binomial_lower_tail_solution.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/expected_outputs/ch08_16_wilson_intervals_solution.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_08/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_08/python/ch08_01_observed_proportions.py,MIT License
+book_one/part_i/chapter_08/python/ch08_02_die_sample_space.py,MIT License
+book_one/part_i/chapter_08/python/ch08_03_conditional_probability.py,MIT License
+book_one/part_i/chapter_08/python/ch08_04_bayes_fruit_update.py,MIT License
+book_one/part_i/chapter_08/python/ch08_05_uniform_density.py,MIT License
+book_one/part_i/chapter_08/python/ch08_06_bernoulli_binomial_calculations.py,MIT License
+book_one/part_i/chapter_08/python/ch08_07_sample_mean_and_accuracy.py,MIT License
+book_one/part_i/chapter_08/python/ch08_08_expected_value_checks.py,MIT License
+book_one/part_i/chapter_08/python/ch08_09_population_and_sample_variance.py,MIT License
+book_one/part_i/chapter_08/python/ch08_10_variance_checks.py,MIT License
+book_one/part_i/chapter_08/python/ch08_11_coin_and_die_frequencies.py,MIT License
+book_one/part_i/chapter_08/python/ch08_12_wilson_recorded_confirmation_counts.py,MIT License
+book_one/part_i/chapter_08/python/ch08_13_paired_format_counts.py,MIT License
+book_one/part_i/chapter_08/python/ch08_14_exact_paired_discordant_counts.py,MIT License
+book_one/part_i/chapter_08/python/ch08_15_binomial_lower_tail_solution.py,MIT License
+book_one/part_i/chapter_08/python/ch08_16_wilson_intervals_solution.py,MIT License
+book_one/part_i/chapter_08/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_08/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_08/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_09/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_09/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_09/educational_collection.md,CC BY-NC 4.0
+book_one/part_i/chapter_09/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_09/expected_outputs/ch09_01_shannon_entropy.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_09/expected_outputs/ch09_02_supplementary_entropy.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_09/expected_outputs/ch09_03_neuron_score_honesty.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_09/expected_outputs/ch09_04_softmax_and_output_entropy.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_09/expected_outputs/ch09_05_binary_entropy_maximum.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_09/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_09/python/ch09_01_shannon_entropy.py,MIT License
+book_one/part_i/chapter_09/python/ch09_02_supplementary_entropy.py,MIT License
+book_one/part_i/chapter_09/python/ch09_03_neuron_score_honesty.py,MIT License
+book_one/part_i/chapter_09/python/ch09_04_softmax_and_output_entropy.py,MIT License
+book_one/part_i/chapter_09/python/ch09_05_binary_entropy_maximum.py,MIT License
+book_one/part_i/chapter_09/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_09/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_09/solutions/quiz_answers.md,CC BY-NC 4.0
+book_one/part_i/chapter_0A/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_0A/datasets/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_0A/datasets/ch0_dual_experiment_results.json,"Recorded-evidence permission: download, study, check and quote recorded numbers with attribution; other rights reserved to LCC Research Lab LLC"
+book_one/part_i/chapter_0A/exercises/exercises.md,CC BY-NC 4.0
+book_one/part_i/chapter_0A/expected_outputs/ch0_rules_vs_learning.py.txt,"Expected-output permission: numerical and factual results may be shared; original explanatory wording, where copyright applies, under CC BY-NC 4.0"
+book_one/part_i/chapter_0A/laboratories/README.md,CC BY-NC 4.0
+book_one/part_i/chapter_0A/python/ch0_rules_vs_learning.py,MIT License
+book_one/part_i/chapter_0A/quizzes/quizzes.md,CC BY-NC 4.0
+book_one/part_i/chapter_0A/solutions/exercise_solutions.md,CC BY-NC 4.0
+book_one/part_i/chapter_0A/solutions/quiz_answers.md,CC BY-NC 4.0
+datasets/ch0_dual_experiment_results.json,"Recorded-evidence permission: download, study, check and quote recorded numbers with attribution; other rights reserved to LCC Research Lab LLC"
+installation/README.md,CC BY-NC 4.0
+installation/linux.md,CC BY-NC 4.0
+installation/macos.md,CC BY-NC 4.0
+installation/windows.md,CC BY-NC 4.0
+requirements.txt,MIT License
+verification/README.md,CC BY-NC 4.0

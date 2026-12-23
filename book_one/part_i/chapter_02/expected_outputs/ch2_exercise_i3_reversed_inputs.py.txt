@@ -1,0 +1,3 @@
+shapes: (2,) (2,)
+z correct  = 0.24
+z reversed = 0.38

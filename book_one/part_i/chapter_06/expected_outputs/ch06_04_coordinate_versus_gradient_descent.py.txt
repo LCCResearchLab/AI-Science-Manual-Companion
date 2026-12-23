@@ -1,0 +1,22 @@
+eta=1.0, stop when L <= 0.01 or after 1000 rounds
+start       alg      rounds  final_L   updates  forward  partials  time_us
+continuity  A coord      17  9.92e-03       51       52        51     21.2
+continuity  B grad       17  9.40e-03       51       18        51     11.4
+zero        A coord      18  9.59e-03       54       55        54     21.6
+zero        B grad       17  9.67e-03       51       18        51     10.7
+moderate    A coord      21  9.93e-03       63       64        63     24.8
+moderate    B grad       21  9.45e-03       63       22        63     13.0
+saturated   A coord     111  9.85e-03      333      334       333    132.7
+saturated   B grad      112  9.42e-03      336      113       336     68.6
+eta=1.0, stop when L <= 2.5e-05 or after 20000 rounds
+start       alg      rounds  final_L   updates  forward  partials  time_us
+continuity  A coord    5101  2.50e-05    15303    15304     15303   6444.4
+continuity  B grad     5098  2.50e-05    15294     5099     15294   3316.5
+zero        A coord    5102  2.50e-05    15306    15307     15306   6450.3
+zero        B grad     5099  2.50e-05    15297     5100     15297   3355.4
+moderate    A coord    5105  2.50e-05    15315    15316     15315   6443.6
+moderate    B grad     5103  2.50e-05    15309     5104     15309   3329.2
+saturated   A coord    5195  2.50e-05    15585    15586     15585   6554.6
+saturated   B grad     5193  2.50e-05    15579     5194     15579   3403.8
+
+The time_us column is machine-dependent. Compare the numerical columns, not the timing column.

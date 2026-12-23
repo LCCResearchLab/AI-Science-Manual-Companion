@@ -1,0 +1,6 @@
+length u = 5.0
+length v = 5.0
+dot u.v = 0.0
+cosine = 0.0
+u - v = [-1.  7.]
+distance = 7.0711

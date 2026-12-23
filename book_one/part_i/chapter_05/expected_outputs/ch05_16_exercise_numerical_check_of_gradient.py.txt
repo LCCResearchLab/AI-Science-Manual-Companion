@@ -1,0 +1,4 @@
+numeric=-0.130201979864
+analytic=-0.130201979852
+abs_err=1.235e-11
+PASS tolerance 1e-08

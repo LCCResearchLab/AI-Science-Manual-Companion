@@ -1,0 +1,13 @@
+=== Previously recorded Book Six Chapter Four confirmation ===
+A ATOMIC: 60/100  p-hat=0.600000  Wilson95=[0.502003, 0.690599]
+B natural English: 62/100  p-hat=0.620000  Wilson95=[0.522098, 0.709024]
+Sol matched: 64/70  p-hat=0.914286  Wilson95=[0.825343, 0.960123]
+
+=== Same observed rate 60%, changing n (clarification C) ===
+n=   5 k=   3  p-hat=0.600  Wilson95=[0.2307, 0.8824]  width=0.6517
+n=  20 k=  12  p-hat=0.600  Wilson95=[0.3866, 0.7812]  width=0.3946
+n= 100 k=  60  p-hat=0.600  Wilson95=[0.5020, 0.6906]  width=0.1886
+n=1000 k= 600  p-hat=0.600  Wilson95=[0.5693, 0.6299]  width=0.0606
+
+Note: '95%' is the nominal level; actual coverage varies for discrete binomial n,k.
+STATUS: educational demonstration — Chapter Eight

@@ -1,0 +1,12 @@
+continuity start, L=0.193852
+  B one iteration: w1=+0.630202 w2=-0.026397 b=+0.317003 L=0.113974
+    A updates w1 at z=+0.240000 using partial -0.130202
+    A updates w2 at z=+0.318121 using partial -0.164262
+    A updates b  at z=+0.449531 using partial -0.185220
+  A one sweep:     w1=+0.630202 w2=-0.035738 b=+0.285220 L=0.120016
+saturated start, L=0.994322
+  B one iteration: w1=+0.503392 w2=-0.195477 b=-5.994346 L=0.994258
+    A updates w1 at z=-5.860000 using partial -0.003392
+    A updates w2 at z=-5.857965 using partial -0.004532
+    A updates b  at z=-5.854339 using partial -0.005686
+  A one sweep:     w1=+0.503392 w2=-0.195468 b=-5.994314 L=0.994257

@@ -1,0 +1,6 @@
+normalize_mass(0.24) = 0.28  (not 0.6)
+normalize_mass(0.40) = 0.6  (example that equals 0.6)
+x_display = [0.24 0.7 ]  (kg, redness)
+x_neuron  = [0.6 0.8]  (normalized mass, redness)
+same vector? False
+z from x_neuron = 0.24

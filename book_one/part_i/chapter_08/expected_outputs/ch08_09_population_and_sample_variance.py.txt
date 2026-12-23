@@ -1,0 +1,7 @@
+mean = 3.0
+population variance = 2.0
+sample variance = 2.5
+population SD = 1.4142135623730951
+sample SD = 1.5811388300841898
+statistics.pvariance = 2
+statistics.variance = 2.5

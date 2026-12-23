@@ -1,0 +1,2 @@
+after first backward: -4.0
+after fresh forward and second backward: -8.0

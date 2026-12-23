@@ -1,0 +1,4 @@
+Traditional rules accuracy on test set: 95.00%
+Tiny neural network accuracy on test set: 60.00%
+Tiny neural network accuracy on train set: 100.00%
+Wrote the reader results file named by --out-path.

@@ -1,0 +1,13 @@
+role 1: tensor calculation
+  z    = +0.240000 +0.000000 -1.860000 -5.860000
+  loss = +0.193852 +0.250000 +0.748739 +0.994322
+role 2: automatic differentiation
+  dL/dw1, dL/dw2, dL/db = -0.130202 -0.173603 -0.217003
+role 3: parameter optimization (one SGD step, lr = 1.0)
+  w1, w2, b = +0.630202 -0.026397 +0.317003
+  recomputed loss = 0.113974
+role 4: batched gradients, one row per starting setting
+  continuity -0.130202 -0.173603 -0.217003
+  zero       -0.150000 -0.200000 -0.250000
+  moderate   -0.121029 -0.161372 -0.201715
+  saturated  -0.003392 -0.004523 -0.005654

@@ -1,0 +1,4 @@
+input_change | sigmoid_output_change
+0 -> 1 | 0.231059
+3 -> 4 | 0.029440
+6 -> 7 | 0.001562

@@ -1,0 +1,7 @@
+Apple score = 0.24
+Orange score = 0.1
+Apple exponential = 1.2712
+Orange exponential = 1.1052
+Apple probability = 53.49%
+Orange probability = 46.51%
+Neg-log penalty if apple correct = 0.6256

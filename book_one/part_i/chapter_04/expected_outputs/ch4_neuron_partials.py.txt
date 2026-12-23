@@ -1,0 +1,20 @@
+baseline z = 0.5*0.6 + (-0.2)*0.8 + 0.1 = 0.2400
+
+Nudge ONE parameter by +0.1, hold the others fixed
+parameter | new value | new z | change in z | rate = change / nudge
+w1 | 0.60 | 0.3000 | +0.0600 | 0.6000
+w2 | -0.10 | 0.3200 | +0.0800 | 0.8000
+b | 0.20 | 0.3400 | +0.1000 | 1.0000
+
+Hand partial derivatives: dz/dw1 = x1, dz/dw2 = x2, dz/db = 1
+  dz/dw1: hand = 0.6000, measured = 0.6000
+  dz/dw2: hand = 0.8000, measured = 0.8000
+  dz/db: hand = 1.0000, measured = 1.0000
+
+Gradient of z with respect to (w1, w2, b) = (0.6, 0.8, 1.0)
+
+Same experiment with a tiny nudge (0.001): rate does not change for this affine neuron
+  w1: 0.6000
+  w2: 0.8000
+  b: 1.0000
+CHECK: each measured rate equals its hand partial derivative -> PASS
