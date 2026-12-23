@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# AI Science Manual — Educational Companion
+# Book One · Part I
+# Copyright (c) 2026 LCC Research Lab LLC
+# Author and Scientific Director: Joseph Fox
+# https://lccresearchlab.com
+# SPDX-License-Identifier: MIT
+
 """Chapter Four — a two-parameter gradient by hand and in code.
 
 Bowl-shaped loss: L(w1, w2) = (w1 - 3)^2 + (w2 + 1)^2, minimum at (3, -1).

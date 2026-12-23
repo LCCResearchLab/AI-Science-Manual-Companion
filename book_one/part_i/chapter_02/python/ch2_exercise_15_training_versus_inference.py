@@ -1,3 +1,10 @@
+# AI Science Manual — Educational Companion
+# Book One · Part I
+# Copyright (c) 2026 LCC Research Lab LLC
+# Author and Scientific Director: Joseph Fox
+# https://lccresearchlab.com
+# SPDX-License-Identifier: MIT
+
 """Educational laboratory — Exercise 15 — training versus inference.
 
 Sealed experimental programs are not modified by this file.

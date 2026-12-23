@@ -1,4 +1,5 @@
 Check 1 source identity    : a58658cd01715b5f581fb1f14e7a314cf71227ecf56f69068543f79ffa03a616 MATCH
+Companion program file     : 0d7e52675d8bf2d2631af0aa932a89dc921658ff4012c20129b30429cd3da2ae
 Check 2 same experiment    : MATCH
 Check 3 results            : rules 95.00%, NN test 60.00%, NN train 100.00% MATCH
 Check 4 inputs recorded    : seed_data 7, seed_nn 3, n_train 100, n_test 20 MATCH

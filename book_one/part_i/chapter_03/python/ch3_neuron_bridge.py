@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# AI Science Manual — Educational Companion
+# Book One · Part I
+# Copyright (c) 2026 LCC Research Lab LLC
+# Author and Scientific Director: Joseph Fox
+# https://lccresearchlab.com
+# SPDX-License-Identifier: MIT
+
 """Chapter Three — Section 9 continuity bridge laboratory (L3.12) verification supplement V2.
 
 Extends V1 with exact formatted-string assertions for:

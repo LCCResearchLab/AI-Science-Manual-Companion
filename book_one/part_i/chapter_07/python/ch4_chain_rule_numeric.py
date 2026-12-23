@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# AI Science Manual — Educational Companion
+# Book One · Part I
+# Copyright (c) 2026 LCC Research Lab LLC
+# Author and Scientific Director: Joseph Fox
+# https://lccresearchlab.com
+# SPDX-License-Identifier: MIT
+
 """Chapter Four — chain rule for compositions, checked numerically.
 
 Example 1: inner u = 2x + 1 (Chapter Three), outer y = u^2.

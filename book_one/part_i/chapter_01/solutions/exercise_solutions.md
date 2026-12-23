@@ -310,7 +310,7 @@ python3 book_one/part_i/chapter_01/python/ch0_rules_vs_learning_reader.py \
 The backslash continues the command onto the next line; both lines together are one command (or type them as one unbroken line).
 
 **Expected:** `Traditional rules accuracy on test set: 95.00%`, `Tiny neural network accuracy on test set: 60.00%`, `Tiny neural network accuracy on train set: 100.00%`.  
-**Full reproduction (optional):** `python3 book_one/part_i/chapter_01/python/ch1_reproduce_ch0_identified.py` adds the SHA-256 identity check (`a58658cd…a616` MATCH), the same-experiment check, and the recorded seeds; it ends with `RESULT: PASS`.  
+**Full reproduction (optional):** `python3 book_one/part_i/chapter_01/python/ch1_reproduce_ch0_identified.py` adds the SHA-256 identity check of the protected Chapter 0A program (`a58658cd…a616` MATCH), the same-experiment check, and the recorded seeds; it ends with `RESULT: PASS`.  
 **Record** your Python version and the three scores. If anything differs, record your output; do not change seeds.  
 **Transparency note.** Appendix H prints the complete original program for scientific transparency. To run the experiment, use the reader version: it performs the identical experiment without overwriting the original documented files.
 

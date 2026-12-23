@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# AI Science Manual — Educational Companion
+# Book One · Part I
+# Copyright (c) 2026 LCC Research Lab LLC
+# Author and Scientific Director: Joseph Fox
+# https://lccresearchlab.com
+# SPDX-License-Identifier: MIT
+
 """Chapter Four — distance and speed: average rate (secant) versus instantaneous rate (tangent).
 
 Illustrative falling-stone model: distance s(t) = 5 * t**2 metres after t seconds

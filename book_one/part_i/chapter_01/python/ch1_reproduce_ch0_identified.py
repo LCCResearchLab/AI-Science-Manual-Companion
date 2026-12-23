@@ -1,4 +1,11 @@
 #!/usr/bin/env python3
+# AI Science Manual — Educational Companion
+# Book One · Part I
+# Copyright (c) 2026 LCC Research Lab LLC
+# Author and Scientific Director: Joseph Fox
+# https://lccresearchlab.com
+# SPDX-License-Identifier: MIT
+
 # Authors: Lisik · Cursik · Chatik
 # Project: From Document to Evidence
 """Chapter One — identified reproduction of the Chapter Zero experiment.
@@ -31,6 +38,26 @@ from pathlib import Path
 EXPECTED_CH0_SOURCE_SHA256 = (
     "a58658cd01715b5f581fb1f14e7a314cf71227ecf56f69068543f79ffa03a616"
 )
+COPYRIGHT_HEADER = (
+    "# AI Science Manual — Educational Companion\n"
+    "# Book One · Part I\n"
+    "# Copyright (c) 2026 LCC Research Lab LLC\n"
+    "# Author and Scientific Director: Joseph Fox\n"
+    "# https://lccresearchlab.com\n"
+    "# SPDX-License-Identifier: MIT\n"
+    "\n"
+)
+
+
+def protected_body(text: str) -> str:
+    if text.startswith("#!"):
+        first, rest = text.split("\n", 1)
+        if not rest.startswith(COPYRIGHT_HEADER):
+            raise SystemExit("RESULT: FAIL")
+        return first + "\n" + rest[len(COPYRIGHT_HEADER) :]
+    if not text.startswith(COPYRIGHT_HEADER):
+        raise SystemExit("RESULT: FAIL")
+    return text[len(COPYRIGHT_HEADER) :]
 
 
 def find_companion_root(start: Path) -> Path:
@@ -84,11 +111,12 @@ def main() -> None:
         str(reader): sha256_file(reader),
     }
 
-    digest = sha256_file(ch0)
+    digest = hashlib.sha256(protected_body(ch0.read_text(encoding="utf-8")).encode("utf-8")).hexdigest()
     identity_ok = digest == EXPECTED_CH0_SOURCE_SHA256
     print("Check 1 source identity    :", digest, "MATCH" if identity_ok else "DIFFERENT")
     if not identity_ok:
         raise SystemExit("RESULT: FAIL")
+    print("Companion program file     :", sha256_file(ch0))
 
     same = experiment_core(ch0.read_text(encoding="utf-8")) == experiment_core(
         reader.read_text(encoding="utf-8")
